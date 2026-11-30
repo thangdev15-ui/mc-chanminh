@@ -1040,6 +1040,11 @@ class Component extends DCLogic {
       loginGoogle: function () {
         var finish = function (response) {
           try {
+            if (response && response.profile) {
+              var direct = response.profile;
+              set({ rvUser: 'google', rvGSub: direct.sub || '', rvP: direct.email || '', rvN: direct.name || 'Khách Google', rvE: '', rvAvatar: direct.picture || '' });
+              return;
+            }
             var token = String(response.credential || '').split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
             var json = decodeURIComponent(atob(token).split('').map(function (c) { return '%' + ('00' + c.charCodeAt(0).toString(16)).slice(-2); }).join(''));
             var profile = JSON.parse(json);
@@ -1049,7 +1054,7 @@ class Component extends DCLogic {
         if (!window.google || !window.google.accounts || !window.google.accounts.id) { set({ rvE: 'Google chưa sẵn sàng. Vui lòng thử lại sau vài giây.' }); return; }
         if (window.google.accounts.oauth2 && window.google.accounts.oauth2.initTokenClient) {
           var client = window.google.accounts.oauth2.initTokenClient({ client_id: '623858802555-n9li7p6n8tdeta070gk21eu8bf76ammf.apps.googleusercontent.com', scope: 'openid email profile', callback: async function (token) {
-            try { var r = await fetch('https://www.googleapis.com/oauth2/v3/userinfo', { headers: { Authorization: 'Bearer ' + token.access_token } }); if (!r.ok) throw new Error('userinfo'); var p = await r.json(); finish({ credential: btoa(JSON.stringify({ sub: p.sub, email: p.email, name: p.name, picture: p.picture })).replace(/=/g, '') + '.x.y' }); } catch (e) { set({ rvE: 'Không đọc được tài khoản Google. Vui lòng thử lại.' }); }
+            try { var r = await fetch('https://www.googleapis.com/oauth2/v3/userinfo', { headers: { Authorization: 'Bearer ' + token.access_token } }); if (!r.ok) throw new Error('userinfo'); var p = await r.json(); finish({ profile: p }); } catch (e) { set({ rvE: 'Không đọc được tài khoản Google. Vui lòng thử lại.' }); }
           }, error_callback: function () { set({ rvE: 'Google đã đóng cửa sổ đăng nhập hoặc trình duyệt đang chặn popup.' }); } });
           client.requestAccessToken({ prompt: 'select_account' });
         } else { set({ rvE: 'Google chưa sẵn sàng. Vui lòng tải lại trang.' }); }
