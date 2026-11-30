@@ -1047,8 +1047,12 @@ class Component extends DCLogic {
           } catch (err) { set({ rvE: 'Không đọc được tài khoản Google. Vui lòng thử lại.' }); }
         };
         if (!window.google || !window.google.accounts || !window.google.accounts.id) { set({ rvE: 'Google chưa sẵn sàng. Vui lòng thử lại sau vài giây.' }); return; }
-        window.google.accounts.id.initialize({ client_id: '623858802555-n9li7p6n8tdeta070gk21eu8bf76ammf.apps.googleusercontent.com', callback: finish, ux_mode: 'popup' });
-        window.google.accounts.id.prompt();
+        if (window.google.accounts.oauth2 && window.google.accounts.oauth2.initTokenClient) {
+          var client = window.google.accounts.oauth2.initTokenClient({ client_id: '623858802555-n9li7p6n8tdeta070gk21eu8bf76ammf.apps.googleusercontent.com', scope: 'openid email profile', callback: async function (token) {
+            try { var r = await fetch('https://www.googleapis.com/oauth2/v3/userinfo', { headers: { Authorization: 'Bearer ' + token.access_token } }); if (!r.ok) throw new Error('userinfo'); var p = await r.json(); finish({ credential: btoa(JSON.stringify({ sub: p.sub, email: p.email, name: p.name, picture: p.picture })).replace(/=/g, '') + '.x.y' }); } catch (e) { set({ rvE: 'Không đọc được tài khoản Google. Vui lòng thử lại.' }); }
+          }, error_callback: function () { set({ rvE: 'Google đã đóng cửa sổ đăng nhập hoặc trình duyệt đang chặn popup.' }); } });
+          client.requestAccessToken({ prompt: 'select_account' });
+        } else { set({ rvE: 'Google chưa sẵn sàng. Vui lòng tải lại trang.' }); }
       },
       dname: s.rvN || '', onName: function (e) { set({ rvN: e.target.value, rvE: '' }); },
       phoneMask: (function (d) { return d.length >= 3 ? '•••• ••• ' + d.slice(-3) : ''; })(String(s.rvP || '').replace(/\D/g, '')),
