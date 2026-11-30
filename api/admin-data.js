@@ -33,5 +33,8 @@ module.exports = async (req, res) => {
       return json(res, 200, { ok: true });
     }
     return json(res, 405, { error: 'Method not allowed' });
-  } catch (e) { console.error(e); return json(res, 500, { error: 'Admin request failed' }); }
+  } catch (e) {
+    console.error(e);
+    return json(res, 500, { error: 'Admin request failed', detail: String(e && e.message || e).slice(0, 240) });
+  }
 };
