@@ -28,7 +28,13 @@ function supabase() {
     }
   };
 }
-function json(res, status, body) { res.status(status).setHeader('content-type', 'application/json'); return res.end(JSON.stringify(body)); }
+function json(res, status, body) {
+  // Use the Node response API directly; this works consistently on Vercel's
+  // serverless runtime and avoids relying on framework-specific res.status().
+  res.statusCode = status;
+  res.setHeader('content-type', 'application/json; charset=utf-8');
+  return res.end(JSON.stringify(body));
+}
 function body(req) { return new Promise((resolve, reject) => { let s=''; req.on('data', c => { s += c; if (s.length > 200000) reject(new Error('Payload too large')); }); req.on('end', () => { try { resolve(JSON.parse(s || '{}')); } catch { reject(new Error('Invalid JSON')); } }); }); }
 async function notify(subject, text) {
   if (!process.env.RESEND_API_KEY) return;
