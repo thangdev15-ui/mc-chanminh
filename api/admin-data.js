@@ -11,7 +11,9 @@ module.exports = async (req, res) => {
   // return a proper challenge instead of surfacing FUNCTION_INVOCATION_FAILED.
   if (!authorized(req)) {
     res.statusCode = 401;
-    res.setHeader('WWW-Authenticate', 'Basic realm="Chấn Minh Admin"');
+    // Header values must be ASCII on Node/Vercel; Vietnamese text here causes
+    // an uncaught ERR_INVALID_CHAR before the 401 response is sent.
+    res.setHeader('WWW-Authenticate', 'Basic realm="Chan Minh Admin"');
     res.setHeader('content-type', 'application/json; charset=utf-8');
     return res.end(JSON.stringify({ error: 'Unauthorized' }));
   }
