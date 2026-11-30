@@ -9,7 +9,11 @@ function supabase() {
           return {
             order(col, opts = {}) {
               const url = base + '/' + table + '?select=' + encodeURIComponent(cols) + '&order=' + col + '.' + (opts.ascending === false ? 'desc' : 'asc');
-              return fetch(url, { headers }).then(async r => ({ data: await r.json(), error: r.ok ? null : new Error('Supabase select failed') }));
+              return fetch(url, { headers }).then(async r => {
+                const raw = await r.text();
+                let data; try { data = JSON.parse(raw); } catch { data = raw; }
+                return { data, error: r.ok ? null : new Error('Supabase select failed: ' + String(raw).slice(0, 240)) };
+              });
             }
           };
         },
