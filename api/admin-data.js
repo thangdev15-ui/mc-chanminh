@@ -7,7 +7,14 @@ function authorized(req) {
   return i >= 0 && raw.slice(0, i) === process.env.ADMIN_USER && raw.slice(i + 1) === process.env.ADMIN_PASSWORD;
 }
 module.exports = async (req, res) => {
-  if (!authorized(req)) { res.setHeader('WWW-Authenticate', 'Basic realm="Chấn Minh Admin"'); return json(res, 401, { error: 'Unauthorized' }); }
+  // Keep the unauthenticated path completely synchronous so Vercel can always
+  // return a proper challenge instead of surfacing FUNCTION_INVOCATION_FAILED.
+  if (!authorized(req)) {
+    res.statusCode = 401;
+    res.setHeader('WWW-Authenticate', 'Basic realm="Chấn Minh Admin"');
+    res.setHeader('content-type', 'application/json; charset=utf-8');
+    return res.end(JSON.stringify({ error: 'Unauthorized' }));
+  }
   try {
     const db = supabase();
     if (req.method === 'GET') {
