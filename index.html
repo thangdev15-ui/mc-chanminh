@@ -114,6 +114,24 @@ h1 span,h2 span,h3 span{-webkit-box-decoration-break:clone}
 .heroimg{max-height:620px}
 .navrow{justify-content:flex-start !important}
 }
+@media (max-width: 700px){
+  html,body{max-width:100%;overflow-x:hidden}
+  .wrap{width:100%;box-sizing:border-box}
+  .g2,.g12,.hero{grid-template-columns:minmax(0,1fr)!important}
+  .g3,.g4,.g5,.g6,.g8{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .footcols{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:20px!important}
+  .wrapflex{flex-wrap:wrap!important}
+  input,select,textarea{max-width:100%;box-sizing:border-box}
+  .cm-btn{max-width:100%;white-space:normal;text-align:center}
+  .facetbar{max-width:100%;box-sizing:border-box}
+}
+@media (max-width: 480px){
+  .g3,.g4,.g5,.g6,.g8,.footcols{grid-template-columns:minmax(0,1fr)!important}
+  .wrap{padding-left:16px!important;padding-right:16px!important}
+  .mbar{gap:4px!important}
+  .mbar>a{min-width:0!important;font-size:10px!important}
+  .mbar>a span{width:38px!important;height:38px!important}
+}
 @media (max-width: 560px){ /* tắt: điện thoại hiển thị y hệt máy tính (560px) */
 .ocard{flex-basis:46% !important}
 .edgearrow{display:none !important}
