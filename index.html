@@ -1726,8 +1726,6 @@ class Component extends DCLogic {
     var scrollToId = function (id) { setTimeout(function () { var el = id ? document.getElementById(id) : null; if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); else if (window.scrollTo) window.scrollTo({ top: 0, behavior: 'smooth' }); }, 90); };
     var goPage = function (pg, id, extra) { return function () { var o = Object.assign({ page: pg, menu: '' }, extra || {}); set(o); scrollToId(id); }; };
     window.__cmGo = function (id) { var pg = pageOf[id]; if (!pg) { scrollToId(id); return; } set({ page: pg, menu: '', cmd: false }); scrollToId(id); };
-    /* Điện thoại: hiển thị y hệt bản máy tính, thu nhỏ vừa màn hình */
-    if (!window.__cmDesk && document.body) { window.__cmDesk = true; var DESK_W = 1200; var cmFit = function () { var b = document.body; if (!b) return; var w = window.innerWidth || 0; if (w && w < DESK_W) { b.style.width = DESK_W + 'px'; b.style.zoom = String(w / DESK_W); } else { b.style.width = ''; b.style.zoom = ''; } }; cmFit(); if (window.addEventListener) window.addEventListener('resize', cmFit); }
     if (!window.__cmNavHook && document.addEventListener) { window.__cmNavHook = true; document.addEventListener('click', function (e) { var a = e.target && e.target.closest ? e.target.closest('a[href^="#"]') : null; if (!a) return; var id = a.getAttribute('href').slice(1); if (!id) return; e.preventDefault(); if (window.__cmGo) window.__cmGo(id); }, true); }
     var evCount = function (k) { return shows.filter(function (x) { return x.ev === k; }).length; };
     var L = function (label, desc, pg, id, extra) { return { label: label, desc: desc, go: goPage(pg, id, extra) }; };
