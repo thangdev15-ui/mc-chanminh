@@ -270,7 +270,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
    Desktop markup, content, behaviour and styles are deliberately shared. */
 @media (max-width:767px){
   html{scroll-padding-top:80px}
-  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))!important}
+  body{padding-top:62px!important;padding-bottom:calc(76px + env(safe-area-inset-bottom))!important}
   .wrap{width:100%;max-width:100%;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box}
   .wrap *,footer *{min-width:0;box-sizing:border-box}
   .sec{padding-top:44px!important;padding-bottom:44px!important}
@@ -285,7 +285,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
   .cm-btn::before{display:none}
   .cm-btn::after{margin-left:10px}
   .cm-btn:active{transform:translateY(1px)}
-  header{background:#0a0a0a!important;border-bottom:1px solid #3c3525!important;box-shadow:none}
+  header{position:fixed!important;inset:0 0 auto!important;width:100%!important;z-index:100!important;background:#0a0a0a!important;border-bottom:1px solid #3c3525!important;box-shadow:0 8px 24px #00000024!important}
   header nav.wrap{padding:10px 16px!important;gap:0!important}
   header nav.wrap>div:first-child{gap:8px!important}
   header a[aria-label="MC Chấn Minh – về đầu trang"]{gap:8px!important}
@@ -400,21 +400,23 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
   .lggrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
   footer{padding:40px 0 24px!important;border-top:2px solid #b7944c!important}
   footer .wrap{gap:28px!important}
-  footer .g2{gap:20px!important}
-  footer .g2>img{width:72px!important;justify-self:start!important}
+  footer .g2{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:24px!important;text-align:center!important}
+  footer .g2>img{width:84px!important;align-self:center!important;justify-self:auto!important}
+  footer .g2>div{display:flex!important;flex-direction:column!important;align-items:center!important;gap:18px!important}
   footer h2{font-size:26px!important;line-height:1.3!important;text-wrap:balance}
   footer h2 span{white-space:normal!important;overflow-wrap:normal!important}
   footer h2 span:last-child{color:#d3b26d!important}
-  footer .g2>div>div{gap:12px!important}
+  footer .g2>div>div{justify-content:center!important;gap:12px!important;flex-wrap:wrap!important}
   footer .g2 a{padding:12px 14px!important;font-size:12px!important;min-height:44px}
   footer .footcols{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px 18px!important;border-top:1px solid #303030!important;padding-top:28px!important;font-size:12px!important}
   footer .footcols>div{gap:0!important}
   footer .footcols>div>span{font-size:10px!important;letter-spacing:1.2px!important;color:#cdb278!important;margin-bottom:8px}
   footer .footcols a{line-height:1.5;padding:7px 0;overflow-wrap:anywhere;max-width:100%}
   footer .footcols>div:last-child{grid-column:1/-1;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px!important}
-  footer .footcols>div:last-child>span,footer .footcols>div:last-child>a[href^="mailto"]{grid-column:1/-1}
+  footer .footcols>div:last-child>span,footer .footcols>div:last-child>a[href="#dat-lich"],footer .footcols>div:last-child>a[href^="mailto"]{grid-column:1/-1}
+  footer .footcols>div:last-child>a{min-width:0!important}
   footer .bigfoot{font-size:14vw!important;white-space:nowrap;line-height:1.2!important;margin-top:24px!important}
-  footer>.wrap:last-child{flex-direction:column!important;gap:12px!important;font-size:11px!important;line-height:1.6}
+  footer>.wrap:last-child{flex-direction:column!important;align-items:center!important;text-align:center!important;gap:12px!important;font-size:11px!important;line-height:1.6}
 }
 @media (max-width:359px){
   .wrap{padding-left:16px!important;padding-right:16px!important}
