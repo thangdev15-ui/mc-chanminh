@@ -198,6 +198,42 @@ body{padding-bottom:84px}
 .zfloat{width:46px !important;height:46px !important;font-size:12px !important}
 .zfloat{margin:0 -8px -8px 0}
 }
+
+/* Responsive layout contract: desktop styles remain unchanged (>=1024px). */
+@media (min-width: 768px) and (max-width: 1023px){
+  .wrap{width:100%;box-sizing:border-box;padding-left:24px!important;padding-right:24px!important}
+  .g3,.g4,.g5,.g6,.g8,.footcols{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .vcardg,.vcardw,.vcardb,.shcard{flex-basis:calc(50% - 9px)!important;max-width:100%}
+  .reelfeat{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
+  .padcard{padding:28px!important}
+  [style*="grid-template-columns: repeat(4"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  [style*="grid-template-columns: repeat(5"]{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  [style*="grid-template-columns: repeat(8"]{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  input,select,textarea{max-width:100%;box-sizing:border-box}
+  img,video,iframe{max-width:100%}
+}
+@media (max-width: 767px){
+  html,body{max-width:100%;overflow-x:hidden}
+  .wrap{width:100%;box-sizing:border-box;padding-left:16px!important;padding-right:16px!important}
+  .g2,.g12,.hero,.g3,.g4,.g5,.g6,.g8,.footcols{grid-template-columns:minmax(0,1fr)!important}
+  .vcardg,.vcardw,.vcardb,.shcard,.ocard{flex-basis:100%!important;max-width:100%;min-width:0}
+  .reelfeat{grid-template-columns:minmax(0,1fr)!important}
+  .reelfeat>*{min-width:0}
+  .blogbanner{padding:22px 18px!important}
+  .padcard{padding:20px!important}
+  .wrapflex{flex-wrap:wrap!important;min-width:0}
+  input,select,textarea{width:100%;max-width:100%;box-sizing:border-box}
+  [style*="grid-template-columns: repeat(2"],
+  [style*="grid-template-columns: repeat(3"],
+  [style*="grid-template-columns: repeat(4"],
+  [style*="grid-template-columns: repeat(5"],
+  [style*="grid-template-columns: repeat(8"]{grid-template-columns:minmax(0,1fr)!important}
+  [style*="grid-template-columns: 140px"]{grid-template-columns:minmax(0,1fr)!important}
+  img,video,iframe{max-width:100%;height:auto}
+  button,a{max-width:100%}
+  .cm-btn{white-space:normal;line-height:1.25;text-align:center}
+  .mbar{width:100%;box-sizing:border-box}
+}
 </style>
 
 <style id="cm-bw">
