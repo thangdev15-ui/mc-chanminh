@@ -266,37 +266,166 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 </style>
 </helmet>
 <style id="cm-mobile-art">
+/* Chấn Minh mobile edition. All overrides are restricted to <=767px.
+   Desktop markup, content, behaviour and styles are deliberately shared. */
 @media (max-width:767px){
-  /* Mobile art direction: a compact stage-like composition with Chấn Minh's
-     black, ivory and gold palette. These rules are mobile-only. */
-  section,footer{overflow:hidden}
-  header{box-shadow:0 6px 24px rgba(0,0,0,.16)}
-  #showreel{background:linear-gradient(180deg,#fff 0%,#fbfaf7 100%)!important;padding-top:28px!important;padding-bottom:34px!important}
-  #showreel .hero{gap:28px!important}
-  #showreel .hero-tag{font-size:18px!important;letter-spacing:2.2px!important;color:#9A7B2F!important}
-  #showreel .hero-h1{font-size:clamp(44px,13vw,58px)!important;line-height:.98!important;letter-spacing:-.045em!important}
-  #showreel p{font-size:16px!important;line-height:1.65!important;color:#3f3f3f!important}
-  #showreel .heroimg{border:1px solid #C9A24A!important;border-radius:14px!important;box-shadow:10px 10px 0 #0A0A0A!important;max-height:none!important}
-  #showreel .cm-btn{min-height:52px!important;padding-left:18px!important;padding-right:18px!important}
-  #showreel + section{padding-top:20px!important;padding-bottom:30px!important;background:#0A0A0A!important}
-  #showreel + section .reelcapwrap{left:18px!important;right:18px!important;bottom:18px!important}
-  #showreel + section .reelcap{font-size:15px!important;line-height:1.25!important}
-  #showreel + section .soundbtn{border-color:#C9A24A!important}
-  .sec{padding-top:54px!important;padding-bottom:54px!important}
-  .h2{font-size:clamp(28px,8vw,38px)!important;line-height:1.05!important;letter-spacing:-.025em!important}
-  .h1{font-size:clamp(48px,15vw,72px)!important}
-  .bigfoot{font-size:25vw!important;line-height:.8!important}
-  footer h2 span{white-space:normal!important;display:block!important;overflow-wrap:anywhere!important}
-  footer .wrap{gap:34px!important}
-  footer .g2{gap:28px!important}
-  footer .g2>img{width:110px!important;justify-self:start!important}
-  footer .g4{gap:26px 18px!important}
-  footer .g4>div{min-width:0!important}
-  footer a{overflow-wrap:anywhere!important}
-  .padcard,.blogbanner,.vcard,.ocard,.shcard{box-shadow:4px 4px 0 rgba(10,10,10,.16)}
-  .toprow{gap:10px!important}
-  .toprow>span{font-size:11px!important;letter-spacing:1.5px!important}
-  .mbar{padding-top:10px!important}
+  html{scroll-padding-top:80px}
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))!important}
+  .wrap{width:100%;max-width:100%;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box}
+  .wrap *,footer *{min-width:0;box-sizing:border-box}
+  .sec{padding-top:44px!important;padding-bottom:44px!important}
+  .pgfade>.sec+.sec{border-top:1px solid #ddd}
+  .h1{font-size:40px!important;line-height:1.12!important}
+  .h2{font-size:28px!important;line-height:1.16!important;letter-spacing:-.025em!important;text-wrap:balance}
+  p{font-size:15px!important;line-height:1.7!important}
+  .g2,.g12{gap:24px!important;grid-template-columns:minmax(0,1fr)!important}
+  .g12>*{grid-column:auto!important}
+  .stk{position:static!important}
+  .cm-btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:12px 16px!important;font-size:12px!important;letter-spacing:.4px!important;line-height:1.4;max-width:100%;white-space:normal}
+  .cm-btn::before{display:none}
+  .cm-btn::after{margin-left:10px}
+  .cm-btn:active{transform:translateY(1px)}
+  header{background:#0a0a0a!important;border-bottom:1px solid #3c3525!important;box-shadow:none}
+  header nav.wrap{padding:10px 16px!important;gap:0!important}
+  header nav.wrap>div:first-child{gap:8px!important}
+  header a[aria-label="MC Chấn Minh – về đầu trang"]{gap:8px!important}
+  .hdlogo{height:34px!important;width:auto!important}
+  .hdname{font-size:12px!important;letter-spacing:1px!important}
+  .hdcta{font-size:10px!important;min-height:40px!important;padding:8px 10px!important;background:#d3b26d!important}
+  .hdcta::after{margin-left:5px}
+  header button.show-sm{width:40px!important;height:40px!important;border-color:#4a4a4a!important}
+  .show-sm{display:flex!important}
+  .hide-sm,.tagline,.navrow,.hdsearch{display:none!important}
+  header>div.show-sm{padding:8px 20px 20px!important;max-height:calc(100dvh - 140px)!important}
+  header>div.show-sm>div{border-color:#303030!important}
+  .mbar{height:auto;min-height:68px;padding:8px 16px calc(8px + env(safe-area-inset-bottom))!important;border-top:1px solid #d9d3c8!important;background:#fff!important;box-shadow:0 -4px 16px #0000000a;gap:8px!important}
+  .mbar>a{flex:1;min-height:46px;color:#282828!important;font-size:10px!important;gap:4px!important}
+  .mbar>a>span{width:28px!important;height:26px!important;border-radius:0!important;background:none!important;color:#171717!important;font-size:10px!important}
+  .mbar>a svg{fill:none;stroke:#171717;stroke-width:1.5}
+  .mbar>a:first-child svg,.mbar>a:nth-child(2) svg{fill:#171717;stroke:none}
+  .mbar>a:last-child{color:#8a682b!important}
+  .mbar>a:last-child svg{stroke:#8a682b}
+  #cm-totop{margin-bottom:76px;width:38px!important;height:38px!important}
+  .zfloat{display:none!important}
+  /* Portrait and introduction share the first screen, like a desktop masthead. */
+  #showreel{padding:24px 20px 20px!important;background:#fff!important}
+  #showreel .hero{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr)!important;grid-template-rows:auto auto auto auto auto auto;gap:10px 16px!important;align-items:center}
+  #showreel .hero-copy,#showreel .hero-copy>.rise{display:contents!important}
+  #showreel .hero-kicker{grid-column:1;grid-row:1;font-size:9px!important;letter-spacing:1.4px!important;line-height:1.6;color:#8c6b2d!important;align-self:end}
+  #showreel .hero-h1{grid-column:1;grid-row:2;font-size:clamp(30px,9vw,48px)!important;line-height:1.02!important;letter-spacing:-.04em!important;align-self:center}
+  #showreel .hero-tag{grid-column:1;grid-row:3;font-size:13px!important;line-height:1.4!important;color:#171717!important;letter-spacing:0!important;align-self:start}
+  #showreel .heroimg{grid-column:2;grid-row:1/4;align-self:stretch;aspect-ratio:3/4;min-height:190px;border:0!important;border-radius:0!important;outline:none!important;box-shadow:none!important;max-height:300px;animation:none}
+  #showreel .heroimg img{width:100%!important;height:100%!important;object-fit:cover;object-position:50% 20%}
+  #showreel .evtypes{grid-column:1/-1;grid-row:4;padding:12px 0;margin-top:8px;border-top:1px solid #ddd4c2;border-bottom:1px solid #ddd4c2;font-size:9px!important;letter-spacing:.6px!important;gap:5px 8px!important;line-height:1.8!important}
+  #showreel .evtypes [aria-hidden]{width:3px!important;height:3px!important}
+  #showreel .hero-copy p{grid-column:1/-1;grid-row:5;margin:4px 0 0!important;font-size:13px!important;line-height:1.65!important;color:#555!important;max-width:none!important}
+  #showreel .hero-action{grid-column:1/-1;grid-row:6;margin-top:4px!important}
+  #showreel .hero-action .cm-btn{background:#0a0a0a!important;color:#fff!important;min-height:44px!important;border:0!important;min-width:190px}
+  #showreel+section{padding:0 20px 24px!important;background:#fff!important}
+  #showreel+section>.rise{aspect-ratio:16/10!important;border:0!important;animation:none}
+  #reelbg{height:100%!important;object-fit:cover;visibility:visible!important}
+  .ytbtn{display:none!important}
+  #showreel+section .reelcapwrap{left:14px!important;right:14px!important;bottom:14px!important;gap:5px!important;padding-left:10px;border-left:2px solid #c9a24a}
+  #showreel+section .reelcapwrap>span:first-child{font-size:9px!important;letter-spacing:1.5px!important}
+  #showreel+section .reelcap{font-size:13px!important;line-height:1.4!important;max-width:85%}
+  #showreel+section .soundbtn{top:10px!important;bottom:auto!important;right:10px!important;min-height:36px!important;padding:0 10px!important;font-size:10px!important;border-color:#ffffff80!important}
+  section[aria-label="Thương hiệu đã đồng hành"]>div{flex-wrap:wrap}
+  section[aria-label="Thương hiệu đã đồng hành"]>div>div{flex-basis:100%;padding:12px 0!important}
+  .logotile{width:100px!important;height:60px!important;border:0!important}
+  .logobtn{width:100%;flex-direction:row!important;gap:12px!important;min-height:40px;font-size:10px!important;background:#f3f1ec!important;color:#333!important}
+  .logobtn>span:last-child{font-size:10px!important}
+  .mobile-profile>.wrap,.mobile-languages>.wrap,.mobile-impact>.wrap{padding-top:36px!important;padding-bottom:36px!important;gap:22px!important}
+  .mobile-profile .h2{font-size:26px!important}
+  .mobile-profile .pdfbox{padding:16px!important;gap:12px!important;border:1px solid #ccc!important;box-shadow:none}
+  .pdfbox>span:first-child{gap:12px!important}
+  .pdfbox>span:first-child>span:first-child{width:38px!important;height:48px!important;flex-shrink:0}
+  .pdfbox>span:last-child{flex-shrink:0}
+  .mobile-impact .g3{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+  .mobile-impact .g3>div{padding-left:10px!important}
+  .mobile-impact .g3>div>span:first-child{font-size:30px!important;color:#d3b26d!important}
+  .mobile-impact .g3>div>span:last-child{font-size:8px!important;letter-spacing:.7px!important}
+  .mobile-impact svg{max-height:340px!important;width:100%!important}
+  .mobile-languages .g3{gap:0!important}
+  .mobile-languages .g3>div{display:grid!important;grid-template-columns:28px minmax(0,1fr)!important;gap:6px 12px!important;padding:20px 0!important;border-top:1px solid #d6d2ca!important;background:#fff!important}
+  .mobile-languages .g3>div>span:first-child{grid-row:1/3;align-self:start;padding-top:5px;letter-spacing:0!important}
+  .mobile-languages .g3>div>span:nth-child(2){font-size:21px!important}
+  .mobile-languages .g3>div>span:last-child{font-size:13px!important;line-height:1.6!important}
+  /* Shared page rhythm: compact headings, swipeable galleries, readable forms. */
+  .mobile-explore>.wrap{padding-top:36px!important;padding-bottom:36px!important;gap:20px!important}
+  .mobile-destinations{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+  .mobile-destinations button{aspect-ratio:3/4!important}
+  .mobile-destinations button>img{height:100%!important}
+  .mobile-destinations button>span:last-child{left:12px!important;right:12px!important;bottom:12px!important;gap:5px!important}
+  .mobile-destinations button>span:last-child>span:first-child{font-size:14px!important;letter-spacing:0!important}
+  .mobile-destinations button>span:last-child>span:nth-child(2){font-size:11px!important;line-height:1.4!important}
+  .mobile-destinations button>span:last-child>span:last-child{font-size:11px!important}
+  .toprow{gap:12px!important;align-items:flex-start!important}
+  .toprow>span{font-size:12px!important}
+  #video>.wrap{gap:24px!important}
+  #player{gap:20px!important;scroll-margin-top:80px!important}
+  #player h2{font-size:22px!important;line-height:1.3!important}
+  #player .wrapflex{flex-direction:row!important;align-items:center!important;gap:10px!important}
+  .vcardw,.vcardb,.shcard{flex-basis:86%!important;max-width:86%!important;box-shadow:none!important;scroll-snap-align:start}
+  .vcardg{flex-basis:calc(50% - 9px)!important;max-width:calc(50% - 9px)!important;box-shadow:none!important}
+  .ocard{flex-basis:44%!important;max-width:44%!important;box-shadow:none!important}
+  .noscroll{overscroll-behavior-x:contain;scroll-snap-type:x proximity}
+  .vcard{box-shadow:none!important}
+  .reelfeat{grid-template-columns:1fr!important}
+  .facetbar{padding:14px!important;gap:16px!important}
+  .facetbar:not(.fb-open){display:none!important}
+  .facetlbl{font-size:11px!important;min-width:100%!important}
+  .facetbar button{min-height:40px}
+  .padcard{padding:22px!important;box-shadow:none!important}
+  .bento{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}
+  .bento>*{grid-column:auto!important;grid-row:auto!important;min-height:0}
+  .bento>.zoom{min-height:300px!important}
+  #outfit-detail{padding:18px!important;gap:22px!important}
+  .scentgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+  .scentgrid button{padding:10px!important}
+  .scentgrid button>span{overflow-wrap:anywhere}
+  #dat-lich form,#hen-gap form{padding:20px!important}
+  input:not([type="checkbox"]):not([type="radio"]),select,textarea{font-size:16px!important;min-height:48px;max-width:100%;border-radius:0;box-sizing:border-box}
+  input[type="checkbox"],input[type="radio"]{width:auto!important;flex-shrink:0}
+  textarea{min-height:120px}
+  #dat-lich .g2,#dat-lich .g3,#hen-gap .g2,#hen-gap .g3{gap:18px!important}
+  #hen-gap [style*="grid-template-columns: repeat(2"]{grid-template-columns:1fr!important}
+  #blog>.wrap,#blog>div>.wrap{padding-top:32px!important;padding-bottom:36px!important}
+  .blogrow{gap:18px!important;padding:24px 0!important}
+  .blogrow>span>span:nth-child(2){font-size:22px!important}
+  #blog article h2{font-size:28px!important}
+  #blog article>button:last-child{grid-template-columns:76px minmax(0,1fr)!important;gap:12px!important;padding:12px!important}
+  #blog article>button:last-child>span:last-child{display:none}
+  #blog article>button:last-child>span:nth-child(2)>span:last-child{font-size:16px!important}
+  .lgdlg{max-width:calc(100vw - 24px)!important;max-height:calc(100dvh - 32px)!important}
+  .lggrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  footer{padding:40px 0 24px!important;border-top:2px solid #b7944c!important}
+  footer .wrap{gap:28px!important}
+  footer .g2{gap:20px!important}
+  footer .g2>img{width:72px!important;justify-self:start!important}
+  footer h2{font-size:26px!important;line-height:1.3!important;text-wrap:balance}
+  footer h2 span{white-space:normal!important;overflow-wrap:normal!important}
+  footer h2 span:last-child{color:#d3b26d!important}
+  footer .g2>div>div{gap:12px!important}
+  footer .g2 a{padding:12px 14px!important;font-size:12px!important;min-height:44px}
+  footer .footcols{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px 18px!important;border-top:1px solid #303030!important;padding-top:28px!important;font-size:12px!important}
+  footer .footcols>div{gap:0!important}
+  footer .footcols>div>span{font-size:10px!important;letter-spacing:1.2px!important;color:#cdb278!important;margin-bottom:8px}
+  footer .footcols a{line-height:1.5;padding:7px 0;overflow-wrap:anywhere;max-width:100%}
+  footer .footcols>div:last-child{grid-column:1/-1;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px!important}
+  footer .footcols>div:last-child>span,footer .footcols>div:last-child>a[href^="mailto"]{grid-column:1/-1}
+  footer .bigfoot{font-size:14vw!important;white-space:nowrap;line-height:1.2!important;margin-top:24px!important}
+  footer>.wrap:last-child{flex-direction:column!important;gap:12px!important;font-size:11px!important;line-height:1.6}
+}
+@media (max-width:359px){
+  .wrap{padding-left:16px!important;padding-right:16px!important}
+  #showreel{padding-left:16px!important;padding-right:16px!important}
+  #showreel .hero{gap:10px 12px!important}
+  #showreel .heroimg{min-height:172px}
+  #showreel .hero-h1{font-size:29px!important}
+  .hdname{font-size:11px!important}
+  .hdlogo{height:30px!important}
+  .hdcta{font-size:9px!important;padding:8px!important}
+  header nav.wrap{padding-left:12px!important;padding-right:12px!important}
 }
 </style>
 <div style="width: 100%; box-sizing: border-box; display: flex; flex-direction: column; background: #0A0A0A; position: relative;">
@@ -305,7 +434,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 <div class="show-sm mbar" style="display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; background: rgba(10,10,10,0.96); backdrop-filter: blur(12px); border-top: 1px solid #5E5E5E; padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); justify-content: space-around; align-items: center;">
 <a href="tel:0937700121" aria-label="Gọi điện" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #E1E1E1; font-size: 11px; font-weight: 700;"><span style="width: 44px; height: 44px; border-radius: 999px; background: #C8372D; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"></path></svg></span>Gọi</a>
 <a href="https://m.me/100075965346162" target="_blank" rel="noopener" aria-label="Nhắn Messenger" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #E1E1E1; font-size: 11px; font-weight: 700;"><span style="width: 44px; height: 44px; border-radius: 999px; background: linear-gradient(135deg, #0A0A0A 0%, #0A0A0A 60%, #0A0A0A 100%); display: flex; align-items: center; justify-content: center;"><svg width="22" height="22" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M12 2C6.4 2 2 6.1 2 11.5c0 3 1.4 5.6 3.7 7.3V22l3.4-1.9c.9.3 1.9.4 2.9.4 5.6 0 10-4.1 10-9.5S17.6 2 12 2zm1 12.8-2.6-2.7-5 2.7 5.5-5.8 2.6 2.7 5-2.7z"></path></svg></span>Messenger</a>
-<a href="mailto:mc.chanminh@gmail.com" target="_blank" rel="noopener" aria-label="Liên hệ" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #E1E1E1; font-size: 11px; font-weight: 700;"><span style="width: 44px; height: 44px; border-radius: 999px; background: #0068FF; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 900;">Email</span>Email</a>
+<a href="mailto:mc.chanminh@gmail.com" target="_blank" rel="noopener" aria-label="Liên hệ" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #E1E1E1; font-size: 11px; font-weight: 700;"><span style="width: 44px; height: 44px; border-radius: 999px; background: #0068FF; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 900;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14"></rect><path d="m3 6 9 7 9-7"></path></svg></span>Email</a>
 <a href="#dat-lich" aria-label="Đặt lịch" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #FFFFFF; font-size: 11px; font-weight: 800;"><span style="width: 44px; height: 44px; border-radius: 999px; background: #FFFFFF; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><line x1="3" y1="10" x2="21" y2="10"></line><line x1="8" y1="3" x2="8" y2="7"></line><line x1="16" y1="3" x2="16" y2="7"></line></svg></span>Đặt lịch</a>
 </div>
 <!-- ===== FLOATING CONTACT ===== -->
@@ -429,14 +558,14 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 <!-- ===== 01 SHOWREEL (hero) ===== -->
 <section class="wrap" id="showreel" style="max-width: 1320px; width: 100%; margin: 0 auto; padding: 36px 40px 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px;">
 <div class="hero g2" style="display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 48px; align-items: center;">
-<div style="display: flex; flex-direction: column; gap: 26px; min-width: 0;">
+<div class="hero-copy" style="display: flex; flex-direction: column; gap: 26px; min-width: 0;">
 <div class="rise" style="display: flex; flex-direction: column; gap: 18px;">
-<span style="font-size: 12px; letter-spacing: 3px; font-weight: 800; color: #9A7B2F;">MC SONG NGỮ - VIỆT - ANH</span>
+<span class="hero-kicker" style="font-size: 12px; letter-spacing: 3px; font-weight: 800; color: #9A7B2F;">MC SONG NGỮ - VIỆT - ANH</span>
 <h1 class="hero-h1" style="margin: 0; font-family: 'MHead', 'Montserrat', sans-serif; font-weight: 400; font-size: 74px; line-height: 1; letter-spacing: -1px; color: #0A0A0A;">Chấn Minh</h1>
 <span class="hero-tag" style="font-family: 'MHead', 'Montserrat', sans-serif; font-size: 27px; line-height: 1.2; color: #0A0A0A;">Kể chuyện đa điểm chạm.</span>
 <span class="evtypes" style="display: flex; flex-wrap: wrap; align-items: center; column-gap: 12px; row-gap: 6px; font-size: 13px; letter-spacing: 1.8px; font-weight: 700; line-height: 1.7; color: #0A0A0A;"><span style="white-space: nowrap;">YEAR END PARTY</span><span aria-hidden="true" style="display: inline-block; width: 6px; height: 6px; background: #C9A24A; transform: rotate(45deg);"></span><span style="white-space: nowrap;">GALA</span><span aria-hidden="true" style="display: inline-block; width: 6px; height: 6px; background: #C9A24A; transform: rotate(45deg);"></span><span style="white-space: nowrap;">VINH DANH</span><span aria-hidden="true" style="display: inline-block; width: 6px; height: 6px; background: #C9A24A; transform: rotate(45deg);"></span><span style="white-space: nowrap;">KỶ NIỆM THÀNH LẬP</span><span aria-hidden="true" style="display: inline-block; width: 6px; height: 6px; background: #C9A24A; transform: rotate(45deg);"></span><span style="white-space: nowrap;">HỘI NGHỊ</span><span aria-hidden="true" style="display: inline-block; width: 6px; height: 6px; background: #C9A24A; transform: rotate(45deg);"></span><span style="white-space: nowrap;">TEAM BUILDING</span><span aria-hidden="true" style="display: inline-block; width: 6px; height: 6px; background: #C9A24A; transform: rotate(45deg);"></span><span style="white-space: nowrap;">SPORT DAY</span></span>
 <p style="margin: 0; font-size: 18px; line-height: 1.7; color: #5E5E5E; max-width: 600px;">Mỗi chương trình đều có câu chuyện riêng, và Chấn Minh chọn kể câu chuyện ấy bằng ngôn từ, cảm xúc và sự kết nối. <span style="color: #5E5E5E;">Từ những khoảnh khắc trang trọng đến những phút giây thăng hoa, Minh mong mỗi lần xuất hiện đều góp phần tạo nên một dấu ấn riêng – tinh tế, tự nhiên và đáng nhớ.</span></p>
-<div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 6px;"><button type="button" onClick="{{heroVideo}}" class="cm-btn cm-b cm-arrow" style="min-height: 50px; background: transparent; border: 1.5px solid #0A0A0A; padding: 0 20px; color: #0A0A0A; font-size: 13px; font-weight: 800; letter-spacing: 1px; cursor: pointer; font-family: inherit; display: inline-flex; align-items: center;">XEM SHOW THỰC TẾ</button></div>
+<div class="hero-action" style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 6px;"><button type="button" onClick="{{heroVideo}}" class="cm-btn cm-b cm-arrow" style="min-height: 50px; background: transparent; border: 1.5px solid #0A0A0A; padding: 0 20px; color: #0A0A0A; font-size: 13px; font-weight: 800; letter-spacing: 1px; cursor: pointer; font-family: inherit; display: inline-flex; align-items: center;">XEM SHOW THỰC TẾ</button></div>
 
 </div>
 </div>
@@ -467,12 +596,12 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 <button class="logobtn" type="button" onClick="{{openLogos}}" style="flex-shrink: 0; min-width: 190px; border: none; background: #0A0A0A; color: #FFFFFF; font-size: 13px; font-weight: 800; letter-spacing: 1px; padding: 0 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;"><span>200+ THƯƠNG HIỆU</span><span style="font-size: 12px; font-weight: 600; letter-spacing: 0;">Xem tất cả →</span></button>
 </div></section>
 
-<section style="background: #FFFFFF; color: #0A0A0A;"><div class="wrap g2" style="max-width: 1320px; margin: 0 auto; padding: 72px 40px; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 40px; align-items: center;">
+<section class="mobile-profile" style="background: #FFFFFF; color: #0A0A0A;"><div class="wrap g2" style="max-width: 1320px; margin: 0 auto; padding: 72px 40px; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 40px; align-items: center;">
 <div style="display: flex; flex-direction: column; gap: 14px;"><span style="font-size: 12px; letter-spacing: 3px; font-weight: 800; color: #9A7B2F;">HỒ SƠ NĂNG LỰC · 2026</span><span class="h2" style="font-family: 'MHead', 'Montserrat', sans-serif; font-size: 42px; line-height: 1.08;">Profile <span style="font-style: italic; color: #0A0A0A;">Chấn Minh</span></span><span style="font-size: 16px; color: #5E5E5E; line-height: 1.6;">Show tiêu biểu, thương hiệu đồng hành, phong cách dẫn. Gửi kèm đề xuất cho khách hàng của bạn.</span></div>
 <a href="https://drive.google.com/file/d/1bsRcm-__OXMWuf11useDPPJOE8026oU6/view?usp=drive_link" target="_blank" rel="noopener" class="lift pdfglow pdfbox" style="text-decoration: none; display: flex; align-items: center; justify-content: space-between; gap: 20px; background: #FFFFFF; color: #0A0A0A; padding: 30px 32px; border-radius: 0; border: 2px solid #0A0A0A;"><span style="display: flex; align-items: center; gap: 18px;"><span style="width: 58px; height: 72px; border: 1.5px solid #0A0A0A; background: #FFFFFF; color: #0A0A0A; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; letter-spacing: 1px;">PDF</span><span style="display: flex; flex-direction: column; gap: 4px;"><span style="font-size: 18px; font-weight: 800; letter-spacing: 2px;">TẢI PROFILE</span><span style="font-size: 13px; color: #0A0A0A;">Google Drive · mở ngay, không cần đăng nhập</span></span></span><span style="width: 52px; height: 52px; border-radius: 999px; background: #0A0A0A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M5 21h14"></path></svg></span></a>
 </div></section>
 <!-- ===== BẢN ĐỒ NHỮNG SỰ KIỆN ===== -->
-<section style="background: #0A0A0A; color: #FFFFFF; border-top: 1px solid #5E5E5E;"><div class="wrap g2" style="max-width: 1320px; margin: 0 auto; padding: 96px 40px; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 56px; align-items: center;">
+<section class="mobile-impact" style="background: #0A0A0A; color: #FFFFFF; border-top: 1px solid #5E5E5E;"><div class="wrap g2" style="max-width: 1320px; margin: 0 auto; padding: 96px 40px; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 56px; align-items: center;">
 <div style="display: flex; flex-direction: column; gap: 20px;">
 <span style="font-size: 12px; letter-spacing: 3px; font-weight: 800; color: #C9A24A;">11 NĂM · KHẮP DẢI CHỮ S</span>
 <h2 class="h2" style="margin: 0; font-family: 'MHead', 'Montserrat', sans-serif; font-weight: 500; font-size: 44px; line-height: 1.08;">Bản đồ những <span style="font-style: italic;">sự kiện.</span></h2>
@@ -483,7 +612,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 <div style="display: flex; justify-content: center;"><svg role="img" aria-label="Bản đồ Việt Nam với các tỉnh thành Chấn Minh đã dẫn chương trình" viewBox="0 0 428 505" style="width: 100%; max-width: 480px; height: auto; display: block; overflow: visible;"><defs><pattern id="vnDots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.05" fill="#4A4A4A"></circle></pattern><radialGradient id="vnGlow"><stop offset="0%" stop-color="#C9A24A" stop-opacity="0.45"></stop><stop offset="100%" stop-color="#C9A24A" stop-opacity="0"></stop></radialGradient><linearGradient id="vnFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05"></stop><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"></stop></linearGradient></defs><path d="M26.2 51.0 C28.2 46.5 34.2 42.0 40.0 39.9 C45.8 37.8 54.2 37.0 61.0 38.3 C67.9 39.7 75.6 47.5 81.1 47.8 C86.6 48.1 89.9 41.5 94.0 39.9 C98.2 38.3 101.5 41.2 106.0 38.3 C110.5 35.5 115.5 23.4 121.0 22.6 C126.5 21.8 132.0 31.3 139.0 33.6 C146.0 36.0 159.5 33.4 163.0 36.8 C166.5 40.2 157.0 48.6 160.0 54.1 C163.0 59.6 174.0 65.9 181.0 69.8 C188.0 73.8 201.5 74.6 202.0 77.7 C202.5 80.9 190.0 84.5 184.0 88.8 C178.0 93.0 170.5 97.7 166.0 102.9 C161.5 108.2 161.3 115.0 157.0 120.2 C152.8 125.5 144.0 128.4 140.5 134.4 C137.0 140.5 137.5 150.4 136.0 156.5 C134.5 162.5 128.5 165.1 131.5 170.6 C134.5 176.2 148.8 183.2 154.0 189.5 C159.3 195.8 159.0 202.2 163.0 208.5 C167.0 214.8 170.5 220.5 178.0 227.3 C185.5 234.2 200.0 242.0 208.0 249.4 C216.0 256.7 221.5 263.0 226.0 271.4 C230.5 279.9 232.5 289.3 235.0 299.8 C237.5 310.3 240.5 324.5 241.0 334.4 C241.5 344.4 238.5 351.8 238.0 359.7 C237.5 367.5 239.5 374.9 238.0 381.7 C236.5 388.5 234.0 395.3 229.0 400.6 C224.0 405.8 214.5 409.5 208.0 413.2 C201.5 416.9 195.5 419.8 190.0 422.7 C184.5 425.5 179.2 427.4 175.0 430.5 C170.8 433.7 167.0 437.6 164.5 441.6 C162.0 445.5 162.8 450.5 160.0 454.2 C157.2 457.8 153.0 459.1 148.0 463.6 C143.0 468.1 136.5 477.2 130.0 480.9 C123.5 484.6 113.0 488.0 109.0 485.7 C105.0 483.3 106.0 473.6 106.0 466.8 C106.0 459.9 110.5 451.0 109.0 444.7 C107.5 438.4 96.0 434.2 97.0 428.9 C98.0 423.7 108.5 416.3 115.0 413.2 C121.5 410.0 130.5 414.0 136.0 410.1 C141.5 406.1 145.0 394.8 148.0 389.6 C151.0 384.3 147.5 382.0 154.0 378.6 C160.5 375.1 181.3 377.0 187.0 369.1 C192.8 361.2 189.0 343.4 188.5 331.3 C188.0 319.2 183.8 307.2 184.0 296.7 C184.3 286.2 191.0 276.2 190.0 268.3 C189.0 260.4 183.0 254.6 178.0 249.4 C173.0 244.1 166.0 243.1 160.0 236.8 C154.0 230.5 147.0 219.5 142.0 211.6 C137.0 203.7 134.5 196.4 130.0 189.5 C125.5 182.7 121.0 175.9 115.0 170.6 C109.0 165.4 100.0 161.7 94.0 158.0 C88.0 154.4 78.0 153.3 79.0 148.6 C80.0 143.9 99.0 135.5 100.0 129.7 C101.0 123.9 92.0 118.2 85.0 114.0 C78.0 109.8 64.0 109.8 58.0 104.5 C52.0 99.2 54.0 88.8 49.0 82.5 C44.0 76.2 31.8 72.0 28.0 66.7 C24.2 61.5 24.2 55.4 26.2 51.0 Z" fill="url(#vnFade)" stroke="none"></path><path d="M26.2 51.0 C28.2 46.5 34.2 42.0 40.0 39.9 C45.8 37.8 54.2 37.0 61.0 38.3 C67.9 39.7 75.6 47.5 81.1 47.8 C86.6 48.1 89.9 41.5 94.0 39.9 C98.2 38.3 101.5 41.2 106.0 38.3 C110.5 35.5 115.5 23.4 121.0 22.6 C126.5 21.8 132.0 31.3 139.0 33.6 C146.0 36.0 159.5 33.4 163.0 36.8 C166.5 40.2 157.0 48.6 160.0 54.1 C163.0 59.6 174.0 65.9 181.0 69.8 C188.0 73.8 201.5 74.6 202.0 77.7 C202.5 80.9 190.0 84.5 184.0 88.8 C178.0 93.0 170.5 97.7 166.0 102.9 C161.5 108.2 161.3 115.0 157.0 120.2 C152.8 125.5 144.0 128.4 140.5 134.4 C137.0 140.5 137.5 150.4 136.0 156.5 C134.5 162.5 128.5 165.1 131.5 170.6 C134.5 176.2 148.8 183.2 154.0 189.5 C159.3 195.8 159.0 202.2 163.0 208.5 C167.0 214.8 170.5 220.5 178.0 227.3 C185.5 234.2 200.0 242.0 208.0 249.4 C216.0 256.7 221.5 263.0 226.0 271.4 C230.5 279.9 232.5 289.3 235.0 299.8 C237.5 310.3 240.5 324.5 241.0 334.4 C241.5 344.4 238.5 351.8 238.0 359.7 C237.5 367.5 239.5 374.9 238.0 381.7 C236.5 388.5 234.0 395.3 229.0 400.6 C224.0 405.8 214.5 409.5 208.0 413.2 C201.5 416.9 195.5 419.8 190.0 422.7 C184.5 425.5 179.2 427.4 175.0 430.5 C170.8 433.7 167.0 437.6 164.5 441.6 C162.0 445.5 162.8 450.5 160.0 454.2 C157.2 457.8 153.0 459.1 148.0 463.6 C143.0 468.1 136.5 477.2 130.0 480.9 C123.5 484.6 113.0 488.0 109.0 485.7 C105.0 483.3 106.0 473.6 106.0 466.8 C106.0 459.9 110.5 451.0 109.0 444.7 C107.5 438.4 96.0 434.2 97.0 428.9 C98.0 423.7 108.5 416.3 115.0 413.2 C121.5 410.0 130.5 414.0 136.0 410.1 C141.5 406.1 145.0 394.8 148.0 389.6 C151.0 384.3 147.5 382.0 154.0 378.6 C160.5 375.1 181.3 377.0 187.0 369.1 C192.8 361.2 189.0 343.4 188.5 331.3 C188.0 319.2 183.8 307.2 184.0 296.7 C184.3 286.2 191.0 276.2 190.0 268.3 C189.0 260.4 183.0 254.6 178.0 249.4 C173.0 244.1 166.0 243.1 160.0 236.8 C154.0 230.5 147.0 219.5 142.0 211.6 C137.0 203.7 134.5 196.4 130.0 189.5 C125.5 182.7 121.0 175.9 115.0 170.6 C109.0 165.4 100.0 161.7 94.0 158.0 C88.0 154.4 78.0 153.3 79.0 148.6 C80.0 143.9 99.0 135.5 100.0 129.7 C101.0 123.9 92.0 118.2 85.0 114.0 C78.0 109.8 64.0 109.8 58.0 104.5 C52.0 99.2 54.0 88.8 49.0 82.5 C44.0 76.2 31.8 72.0 28.0 66.7 C24.2 61.5 24.2 55.4 26.2 51.0 Z" fill="url(#vnDots)" stroke="#3A3A3A" stroke-width="0.8" stroke-linejoin="round"></path><ellipse cx="81.1" cy="434.6" rx="4.5" ry="8" fill="url(#vnDots)" stroke="#3A3A3A" stroke-width="0.8"></ellipse><circle cx="322.0" cy="236.8" r="1.4" fill="#5E5E5E"></circle><circle cx="328.0" cy="240.8" r="1.4" fill="#5E5E5E"></circle><circle cx="317.0" cy="241.8" r="1.4" fill="#5E5E5E"></circle><circle cx="325.0" cy="231.8" r="1.4" fill="#5E5E5E"></circle><circle cx="320.0" cy="245.8" r="1.4" fill="#5E5E5E"></circle><text x="322.0" y="260.8" text-anchor="middle" fill="#5E5E5E" font-size="9.5" letter-spacing="0.5" font-family="Montserrat, sans-serif">Q.đ. Hoàng Sa</text><circle cx="388.0" cy="441.6" r="1.4" fill="#5E5E5E"></circle><circle cx="394.0" cy="445.6" r="1.4" fill="#5E5E5E"></circle><circle cx="383.0" cy="446.6" r="1.4" fill="#5E5E5E"></circle><circle cx="391.0" cy="436.6" r="1.4" fill="#5E5E5E"></circle><circle cx="386.0" cy="450.6" r="1.4" fill="#5E5E5E"></circle><text x="388.0" y="465.6" text-anchor="middle" fill="#5E5E5E" font-size="9.5" letter-spacing="0.5" font-family="Montserrat, sans-serif">Q.đ. Trường Sa</text><path class="vnarc" d="M161.8 417.0 Q223.1 259.0 174.4 96.6" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q217.1 258.3 162.4 99.5" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q204.5 251.4 137.5 94.1" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q206.3 264.0 141.1 118.7" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q203.4 269.8 135.4 132.8" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q235.0 348.0 208.6 251.0" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q234.2 357.8 216.1 266.1" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q234.9 367.9 226.0 280.3" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q228.5 392.9 238.6 322.8" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q200.5 399.7 203.5 357.4" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q199.5 414.7 215.2 380.4" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q213.5 416.8 237.7 371.0" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q209.7 421.8 236.5 381.7" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q184.8 427.6 205.0 412.3" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q170.4 428.5 184.6 426.4" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q164.0 427.5 174.4 430.5" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q158.3 403.7 145.0 400.6" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q141.5 420.9 135.4 440.6" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><path class="vnarc" d="M161.8 417.0 Q116.2 401.6 81.1 434.6" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><circle cx="161.8" cy="417.0" r="40" fill="url(#vnGlow)"></circle><circle cx="158.0" cy="424.6" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="157.3" cy="410.7" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="151.4" cy="414.6" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="173.1" cy="421.3" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="172.8" cy="419.6" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="169.0" cy="420.3" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="148.2" cy="424.0" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="168.4" cy="423.5" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="150.3" cy="405.2" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="152.1" cy="411.9" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="169.2" cy="415.9" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="168.0" cy="409.3" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="166.8" cy="423.4" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="156.4" cy="431.1" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="167.2" cy="428.6" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle cx="154.9" cy="408.8" r="1.6" fill="#C9A24A" fill-opacity="0.9"></circle><circle class="vnpulse" cx="161.8" cy="417.0" r="12" fill="none" stroke="#C9A24A" stroke-width="1.2"></circle><circle cx="161.8" cy="417.0" r="6" fill="#C9A24A" stroke="#0A0A0A" stroke-width="1.5"></circle><circle cx="174.4" cy="96.6" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="174.4" cy="96.6" r="3" fill="#C9A24A"></circle><line x1="174.4" y1="96.6" x2="263" y2="62" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="66" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Quảng Ninh</text><circle cx="162.4" cy="99.5" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="162.4" cy="99.5" r="3" fill="#C9A24A"></circle><line x1="162.4" y1="99.5" x2="263" y2="84" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="88" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Hải Phòng</text><circle cx="137.5" cy="94.1" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="137.5" cy="94.1" r="3" fill="#C9A24A"></circle><line x1="137.5" y1="94.1" x2="263" y2="106" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="110" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Hà Nội</text><circle cx="141.1" cy="118.7" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="141.1" cy="118.7" r="3" fill="#C9A24A"></circle><line x1="141.1" y1="118.7" x2="263" y2="128" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="132" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Ninh Bình</text><circle cx="135.4" cy="132.8" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="135.4" cy="132.8" r="3" fill="#C9A24A"></circle><line x1="135.4" y1="132.8" x2="263" y2="150" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="154" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Thanh Hóa</text><circle cx="208.6" cy="251.0" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="208.6" cy="251.0" r="3" fill="#C9A24A"></circle><line x1="208.6" y1="251.0" x2="263" y2="232" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="236" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Đà Nẵng</text><circle cx="216.1" cy="266.1" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="216.1" cy="266.1" r="3" fill="#C9A24A"></circle><line x1="216.1" y1="266.1" x2="263" y2="254" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="258" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Quảng Nam</text><circle cx="226.0" cy="280.3" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="226.0" cy="280.3" r="3" fill="#C9A24A"></circle><line x1="226.0" y1="280.3" x2="263" y2="276" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="280" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Quảng Ngãi</text><circle cx="238.6" cy="322.8" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="238.6" cy="322.8" r="3" fill="#C9A24A"></circle><line x1="238.6" y1="322.8" x2="263" y2="302" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="306" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Quy Nhơn</text><circle cx="203.5" cy="357.4" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="203.5" cy="357.4" r="3" fill="#C9A24A"></circle><line x1="203.5" y1="357.4" x2="185" y2="326" stroke="#5E5E5E" stroke-width="0.7"></line><text x="180" y="330" text-anchor="end" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Đắk Lắk</text><circle cx="215.2" cy="380.4" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="215.2" cy="380.4" r="3" fill="#C9A24A"></circle><line x1="215.2" y1="380.4" x2="185" y2="350" stroke="#5E5E5E" stroke-width="0.7"></line><text x="180" y="354" text-anchor="end" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Lâm Đồng (Đà Lạt)</text><circle cx="237.7" cy="371.0" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="237.7" cy="371.0" r="3" fill="#C9A24A"></circle><line x1="237.7" y1="371.0" x2="263" y2="344" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="348" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Nha Trang</text><circle cx="236.5" cy="381.7" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="236.5" cy="381.7" r="3" fill="#C9A24A"></circle><line x1="236.5" y1="381.7" x2="263" y2="368" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="372" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Cam Ranh</text><circle cx="205.0" cy="412.3" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="205.0" cy="412.3" r="3" fill="#C9A24A"></circle><line x1="205.0" y1="412.3" x2="263" y2="396" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="400" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Phan Thiết (Mũi Né)</text><circle cx="184.6" cy="426.4" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="184.6" cy="426.4" r="3" fill="#C9A24A"></circle><line x1="184.6" y1="426.4" x2="263" y2="422" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="426" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Hồ Tràm</text><circle cx="174.4" cy="430.5" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="174.4" cy="430.5" r="3" fill="#C9A24A"></circle><line x1="174.4" y1="430.5" x2="263" y2="448" stroke="#5E5E5E" stroke-width="0.7"></line><text x="268" y="452" text-anchor="start" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Vũng Tàu</text><circle cx="145.0" cy="400.6" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="145.0" cy="400.6" r="3" fill="#C9A24A"></circle><line x1="145.0" y1="400.6" x2="115" y2="378" stroke="#5E5E5E" stroke-width="0.7"></line><text x="110" y="382" text-anchor="end" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Tây Ninh</text><circle cx="135.4" cy="440.6" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="135.4" cy="440.6" r="3" fill="#C9A24A"></circle><line x1="135.4" y1="440.6" x2="123" y2="474" stroke="#5E5E5E" stroke-width="0.7"></line><text x="118" y="478" text-anchor="end" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Cần Thơ</text><circle cx="81.1" cy="434.6" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="81.1" cy="434.6" r="3" fill="#C9A24A"></circle><line x1="81.1" y1="434.6" x2="67" y2="408" stroke="#5E5E5E" stroke-width="0.7"></line><text x="62" y="412" text-anchor="end" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Phú Quốc</text><path class="vnarc" d="M161.8 417.0 Q162.7 425.4 170.5 428.6" fill="none" stroke="#C9A24A" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"></path><circle cx="170.5" cy="428.6" r="5.5" fill="#C9A24A" fill-opacity="0.2"></circle><circle cx="170.5" cy="428.6" r="3" fill="#C9A24A"></circle><line x1="170.5" y1="428.6" x2="123" y2="450" stroke="#5E5E5E" stroke-width="0.7"></line><text x="118" y="454" text-anchor="end" fill="#E1E1E1" font-size="11.5" font-weight="600" letter-spacing="0.4" font-family="Montserrat, sans-serif">Cần Giờ</text><line x1="167.8" y1="422.0" x2="263" y2="486" stroke="#C9A24A" stroke-width="0.9"></line><text x="268" y="482" fill="#FFFFFF" font-size="13" font-weight="800" letter-spacing="1.5" font-family="Montserrat, sans-serif">TP. HỒ CHÍ MINH</text><text x="268" y="497" fill="#C9A24A" font-size="10" font-weight="700" letter-spacing="1.2" font-family="Montserrat, sans-serif">PHẦN LỚN CHƯƠNG TRÌNH</text></svg></div>
 </div></section>
 <!-- ===== BA NGÔN NGỮ ===== -->
-<section style="background: #FFFFFF; color: #0A0A0A;"><div class="wrap" style="max-width: 1320px; margin: 0 auto; padding: 96px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 36px;">
+<section class="mobile-languages" style="background: #FFFFFF; color: #0A0A0A;"><div class="wrap" style="max-width: 1320px; margin: 0 auto; padding: 96px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 36px;">
 <div style="display: flex; flex-direction: column; gap: 14px;"><span style="font-size: 12px; letter-spacing: 3px; font-weight: 800; color: #9A7B2F;">VIỆT · ANH · SONG NGỮ</span><h2 class="h2" style="margin: 0; font-family: 'MHead', 'Montserrat', sans-serif; font-weight: 500; font-size: 44px; line-height: 1.08;">Đổi ngôn ngữ, <span style="font-style: italic;">không đổi phong độ.</span></h2></div>
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;"><div style="border-top: 3px solid #0A0A0A; background: #F2F2F2; padding: 28px 28px 32px; display: flex; flex-direction: column; gap: 12px;"><span style="font-size: 12px; letter-spacing: 3px; font-weight: 800; color: #9A7B2F;">01</span><span style="font-family: 'MHead', 'Montserrat', sans-serif; font-size: 30px; line-height: 1.1; font-weight: 500;">Tiếng Việt</span><span style="font-size: 15px; line-height: 1.6; color: #5E5E5E;">Gần gũi, tự nhiên, đúng tinh thần và văn hoá của từng doanh nghiệp.</span></div><div style="border-top: 3px solid #0A0A0A; background: #F2F2F2; padding: 28px 28px 32px; display: flex; flex-direction: column; gap: 12px;"><span style="font-size: 12px; letter-spacing: 3px; font-weight: 800; color: #9A7B2F;">02</span><span style="font-family: 'MHead', 'Montserrat', sans-serif; font-size: 30px; line-height: 1.1; font-weight: 500;">English</span><span style="font-size: 15px; line-height: 1.6; color: #5E5E5E;">Cho khách quốc tế và ban lãnh đạo nước ngoài, cùng một sự chỉn chu như tiếng Việt.</span></div><div style="border-top: 3px solid #0A0A0A; background: #F2F2F2; padding: 28px 28px 32px; display: flex; flex-direction: column; gap: 12px;"><span style="font-size: 12px; letter-spacing: 3px; font-weight: 800; color: #9A7B2F;">03</span><span style="font-family: 'MHead', 'Montserrat', sans-serif; font-size: 30px; line-height: 1.1; font-weight: 500;">Song ngữ</span><span style="font-size: 15px; line-height: 1.6; color: #5E5E5E;">Chuyển ngữ liền mạch trong cùng một chương trình. Hơn 150 show song ngữ đã dẫn.</span></div></div>
 </div></section>
@@ -1000,9 +1129,9 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 </div></sc-if>
 
 <sc-if value="{{pg.home}}" hint-placeholder-val="{{ true }}"><div class="pgfade">
-<section style="background: #FFFFFF; color: #0A0A0A;"><div class="wrap" style="max-width: 1320px; width: 100%; margin: 0 auto; padding: 90px 40px 110px; box-sizing: border-box; display: flex; flex-direction: column; gap: 26px;">
+<section class="mobile-explore" style="background: #FFFFFF; color: #0A0A0A;"><div class="wrap" style="max-width: 1320px; width: 100%; margin: 0 auto; padding: 90px 40px 110px; box-sizing: border-box; display: flex; flex-direction: column; gap: 26px;">
 <span class="h2" style="font-family: 'MHead', 'Montserrat', sans-serif; font-size: 35px; line-height: 1.1;">Mỗi sân khấu, <span style="font-style: italic; color: #0A0A0A;">một câu chuyện.</span></span>
-<div class="g4" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px;">
+<div class="g4 mobile-destinations" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px;">
 <sc-for list="{{homeTiles}}" as="ht" hint-placeholder-count="4"><button type="button" onClick="{{ht.go}}" class="zoom lift" style="position: relative; display: block; aspect-ratio: 3 / 4; border: none; border-radius: 0; overflow: hidden; padding: 0; background: #0A0A0A; text-align: left; color: #FFFFFF;"><img src="{{ht.img}}" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: {{ht.pos}}; display: block;"><span style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,0.88) 100%);"></span><span style="position: absolute; left: 20px; right: 20px; bottom: 20px; display: flex; flex-direction: column; gap: 6px;"><span style="font-size: 20px; font-weight: 800; letter-spacing: 1px;">{{ht.label}}</span><span style="font-size: 14px; color: #E1E1E1; line-height: 1.45;">{{ht.desc}}</span><span style="font-size: 13px; font-weight: 800; color: #FFFFFF; margin-top: 4px;">Xem →</span></span></button></sc-for>
 </div>
 </div></section>
