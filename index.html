@@ -323,7 +323,9 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
   #showreel .hero-action .cm-btn{background:#0a0a0a!important;color:#fff!important;min-height:44px!important;border:0!important;min-width:190px}
   #showreel+section{padding:0 20px 24px!important;background:#fff!important}
   #showreel+section>.rise{aspect-ratio:16/10!important;border:0!important;animation:none}
-  #reelbg{height:100%!important;object-fit:cover;visibility:visible!important}
+  #reelbg{display:block!important;height:100%!important;object-fit:cover;visibility:visible!important;opacity:1!important;z-index:1!important}
+  #showreel+section>.rise>div{z-index:2}
+  #showreel+section .reelcapwrap{z-index:3}
   .ytbtn{display:none!important}
   #showreel+section .reelcapwrap{left:14px!important;right:14px!important;bottom:14px!important;gap:5px!important;padding-left:10px;border-left:2px solid #c9a24a}
   #showreel+section .reelcapwrap>span:first-child{font-size:9px!important;letter-spacing:1.5px!important}
@@ -359,6 +361,24 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
   .mobile-destinations button>span:last-child>span:first-child{font-size:14px!important;letter-spacing:0!important}
   .mobile-destinations button>span:last-child>span:nth-child(2){font-size:11px!important;line-height:1.4!important}
   .mobile-destinations button>span:last-child>span:last-child{font-size:11px!important}
+  /* Keep the outfit selector and its portrait together, like the desktop composition. */
+  #ho-so>.wrap>.g2{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)!important;gap:12px!important;align-items:start!important}
+  #ho-so>.wrap>.g2>div:first-child{gap:18px!important}
+  #ho-so>.wrap>.g2>div:first-child>div{gap:8px!important}
+  #ho-so>.wrap>.g2>div:first-child button{min-height:34px!important;padding:0 8px!important;font-size:10px!important}
+  #ho-so .padcard{padding:14px!important;gap:14px!important}
+  #ho-so .padcard>div:first-child{align-items:flex-start!important}
+  #ho-so .padcard>div:first-child>span{font-size:9px!important;letter-spacing:1px!important}
+  #ho-so .padcard>div:first-child button{min-height:32px!important;padding:0 8px!important;font-size:10px!important}
+  #ho-so .padcard>div:nth-child(2) h3{font-size:18px!important}
+  #ho-so .padcard>div:nth-child(2) p{font-size:11px!important;line-height:1.45!important}
+  #ho-so .padcard>div:nth-child(3){grid-template-columns:1fr!important;gap:8px!important;padding:8px!important}
+  #ho-so .padcard>div:nth-child(3)>div:first-child{height:150px!important}
+  #ho-so .padcard>div:nth-child(3)>div:last-child{gap:8px!important}
+  #ho-so .padcard>div:nth-child(3) span{font-size:10px!important}
+  #trang-phuc .edgewrap [data-scroller]{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;overflow:visible!important;scroll-snap-type:none!important;gap:10px!important}
+  #trang-phuc .edgewrap .ocard{flex:none!important;width:auto!important;max-width:none!important;flex-basis:auto!important;scroll-snap-align:none!important}
+  #trang-phuc .edgewrap .edgearrow{display:none!important}
   .toprow{gap:12px!important;align-items:flex-start!important}
   .toprow>span{font-size:12px!important}
   #video>.wrap{gap:24px!important}
@@ -419,6 +439,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
   footer>.wrap:last-child{flex-direction:column!important;align-items:center!important;text-align:center!important;gap:12px!important;font-size:11px!important;line-height:1.6}
 }
 @media (max-width:359px){
+  #ho-so>.wrap>.g2{grid-template-columns:1fr!important}
   .wrap{padding-left:16px!important;padding-right:16px!important}
   #showreel{padding-left:16px!important;padding-right:16px!important}
   #showreel .hero{gap:10px 12px!important}
