@@ -168,6 +168,7 @@ h1 span,h2 span,h3 span{-webkit-box-decoration-break:clone}
 .olabel{width:100px !important}
 }
 .show-sm{display:none !important}
+.home-brand-stamp{display:none}
 @media (max-width: 560px){ /* tắt: điện thoại hiển thị y hệt máy tính (560px) */
 .show-sm{display:flex !important}
 .navrow{display:none !important}
@@ -273,6 +274,11 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 /* Chấn Minh mobile edition. All overrides are restricted to <=767px.
    Desktop markup, content, behaviour and styles are deliberately shared. */
 @media (max-width:767px){
+  .home-brand-stamp{display:flex!important;align-items:center;gap:14px;padding:18px 20px;background:#0a0a0a;color:#fff;border-top:1px solid #3c3525;border-bottom:1px solid #3c3525}
+  .home-brand-stamp img{width:54px;height:54px;object-fit:contain;flex-shrink:0}
+  .home-brand-stamp div{display:flex;flex-direction:column;gap:4px;min-width:0}
+  .home-brand-stamp strong{font-size:18px;letter-spacing:2px;line-height:1;color:#fff}
+  .home-brand-stamp span{font-size:8px;letter-spacing:1.5px;line-height:1.4;color:#d3b26d}
   html{scroll-padding-top:80px}
   body{padding-top:62px!important;padding-bottom:calc(76px + env(safe-area-inset-bottom))!important}
   .wrap{width:100%;max-width:100%;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box}
@@ -614,6 +620,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 </header>
 
 <sc-if value="{{pg.home}}" hint-placeholder-val="{{ true }}"><div class="pgfade">
+<div class="home-brand-stamp" aria-label="Chấn Minh — Connecting Moments, Creating Impact"><img src="./assets/logo-emblem.png" alt="Logo Chấn Minh"><div><strong>CHẤN MINH</strong><span>CONNECTING MOMENTS<br>CREATING IMPACT</span></div></div>
 <div style="background: #FFFFFF; color: #0A0A0A;">
 <!-- ===== 01 SHOWREEL (hero) ===== -->
 <section class="wrap" id="showreel" style="max-width: 1320px; width: 100%; margin: 0 auto; padding: 36px 40px 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px;">
