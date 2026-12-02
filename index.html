@@ -389,6 +389,14 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
   #trang-phuc .edgewrap .ocard{flex:none!important;width:auto!important;max-width:none!important;flex-basis:auto!important;scroll-snap-align:none!important}
   #trang-phuc .edgewrap .edgearrow{display:none!important}
   /* About page keeps image and message paired, instead of splitting them into distant blocks. */
+  #ve-chan-minh>.wrap.g12.sec{display:flex!important;flex-direction:column!important;gap:24px!important}
+  #ve-chan-minh>.wrap.g12.sec>.stk{order:2!important}
+  #ve-chan-minh>.wrap.g12.sec>div:nth-child(2){order:1!important;padding-top:0!important}
+  #ve-chan-minh>.wrap:not(.g12)>.g2>div:has(img){order:2!important}
+  #ve-chan-minh>.wrap:not(.g12)>.g2>div:not(:has(img)){order:1!important}
+  #ve-chan-minh>.wrap:not(.g12)>.g3>div:has(img){display:flex!important;flex-direction:column!important}
+  #ve-chan-minh>.wrap:not(.g12)>.g3>div:has(img)>img{order:2!important}
+  #ve-chan-minh>.wrap:not(.g12)>.g3>div:has(img)>div{order:1!important}
   #ve-chan-minh>.wrap:last-child>.g2{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
   #ve-chan-minh>.wrap:last-child>.g2>div{min-height:190px!important}
   #ve-chan-minh>.wrap:last-child>.g2 .padcard{padding:16px!important;gap:9px!important}
