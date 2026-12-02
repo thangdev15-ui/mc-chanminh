@@ -1289,7 +1289,7 @@ class Component extends DCLogic {
       text: s[p + 'X'] || '',
       onText: function (e) { var x = {}; x[p + 'X'] = e.target.value; x[p + 'E'] = ''; set(x); },
       err: s[p + 'E'] || '', hasErr: !!s[p + 'E'],
-      submit: function () {
+      submit: async function () {
         var txt = (self.state[p + 'X'] || '').trim(), st = self.state[p + 'S'] || 0;
         if (!st || !txt) { var x = {}; x[p + 'E'] = 'Chọn số sao và viết vài dòng cảm nhận nhé.'; set(x); return; }
         var rv = Object.assign({}, self.state.reviews); rv[target] = (rv[target] || []).concat([{ stars: st, text: txt }]);
@@ -1916,8 +1916,14 @@ class Component extends DCLogic {
         if (String(s.fNote || '').trim()) lines.push('— Ghi chú: ' + s.fNote);
         var msg = lines.join('\n');
         try { navigator.clipboard.writeText(msg); } catch (e) {}
-        try { window.open('mailto:mc.chanminh@gmail.com', '_blank', 'noopener'); } catch (e) {}
-        set({ sent: true, fErr: '', fMsg: msg });
+        try {
+          var resp = await fetch('/api/submit-lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
+            name: s.fName, phone: s.fPhone, email: s.fEmail, eventType: tl[s.fType] || s.fType || '', eventDate: s.fDate || null,
+            guests: s.fGuests, city: s.fProv, venue: s.fVenue, language: ((typeof langLabel !== 'undefined' && langLabel[s.fLang]) || s.fLang || ''), note: s.fNote
+          }) });
+          if (!resp.ok) { var apiErr = await resp.json().catch(function(){ return {}; }); throw new Error(apiErr.error || 'Không thể gửi yêu cầu lúc này'); }
+          set({ sent: true, fErr: '', fMsg: msg });
+        } catch (e) { set({ tried: true, fErr: e.message || 'Không thể gửi yêu cầu lúc này. Vui lòng thử lại.' }); }
       },
       msg: s.fMsg || '',
       copyMsg: function () { try { navigator.clipboard.writeText(self.state.fMsg || ''); } catch (e) {} set({ fCopied: true }); },
