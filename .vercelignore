@@ -1,0 +1,4 @@
+assets/*.mp4
+output/
+.playwright-cli/
+matched-r2-manifest.json
