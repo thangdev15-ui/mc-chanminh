@@ -404,13 +404,21 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
   #ve-chan-minh>.wrap:not(.g12)>.g3>div:has(img){display:flex!important;flex-direction:column!important}
   #ve-chan-minh>.wrap:not(.g12)>.g3>div:has(img)>img{order:2!important}
   #ve-chan-minh>.wrap:not(.g12)>.g3>div:has(img)>div{order:1!important}
-  #ve-chan-minh>.wrap:last-child>.g2{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+  #ve-chan-minh>.wrap:last-child>.g2{grid-template-columns:minmax(0,1fr)!important;gap:0!important}
   #ve-chan-minh>.wrap:last-child>.g2>div{min-height:190px!important}
   #ve-chan-minh>.wrap:last-child>.g2 .padcard{padding:16px!important;gap:9px!important}
   #ve-chan-minh>.wrap:last-child>.g2 .padcard>span:last-child{font-size:14px!important;line-height:1.4!important}
+  #ve-chan-minh>.wrap:last-child>.g2>div:has(img){min-height:0!important;aspect-ratio:4/3}
+  #ve-chan-minh>.wrap:last-child>.g2 .padcard{min-height:0!important;padding:24px!important}
+  #ve-chan-minh>.wrap:last-child>.g2 .padcard>span:last-child{font-size:18px!important;line-height:1.55!important;text-align:left!important}
+  #ve-chan-minh>.wrap:last-child>.g3>div{width:100%;min-width:0}
+  #ve-chan-minh>.wrap:last-child>.g3 .padcard{padding:24px!important}
+  #ve-chan-minh [style*="MQuote"]{text-align:left!important;text-wrap:pretty}
+  header .tagline{display:flex!important;font-size:6px!important;letter-spacing:.7px!important}
+  #video>.wrap>div:first-child h2{font-size:clamp(18px,5.4vw,32px)!important;white-space:nowrap!important}
   #ve-chan-minh>.wrap:last-child>.g5{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
   #ve-chan-minh>.wrap:last-child>.g5>div{padding:14px!important}
-  #ve-chan-minh>.wrap:last-child>.g3{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  #ve-chan-minh>.wrap:last-child>.g3{grid-template-columns:minmax(0,1fr)!important;gap:20px!important}
   #ve-chan-minh>.wrap:last-child>.g3>div>div{padding:14px!important}
   .toprow{gap:12px!important;align-items:flex-start!important}
   .toprow>span{font-size:12px!important}
@@ -501,7 +509,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 <div class="show-sm mbar" style="display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; background: rgba(10,10,10,0.96); backdrop-filter: blur(12px); border-top: 1px solid #5E5E5E; padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); justify-content: space-around; align-items: center;">
 <a href="https://zalo.me/0937700121" target="_blank" rel="noopener" aria-label="Nhắn Zalo" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #E1E1E1; font-size: 11px; font-weight: 700;"><span style="width: 44px; height: 44px; border-radius: 999px; background: #0068FF; display: flex; align-items: center; justify-content: center;"><svg width="25" height="25" viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M7.2 6.2h17.6c1.7 0 3 1.3 3 3v8.6c0 1.7-1.3 3-3 3h-7.3l-5.3 4.1.9-4.1H7.2c-1.7 0-3-1.3-3-3V9.2c0-1.7 1.3-3 3-3Zm4.2 4.3v2.2h3.1l-3.4 4.6v1.5h6.7v-2.2h-3.2l3.4-4.6v-1.5h-6.6Zm8.1 0v8.3h2.3v-8.3h-2.3Z"/></svg></span>Zalo</a>
 <a href="https://www.facebook.com/profile.php?id=100075965346162&amp;locale=vi_VN" target="_blank" rel="noopener" aria-label="Facebook Fanpage" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #E1E1E1; font-size: 11px; font-weight: 700;"><span style="width: 44px; height: 44px; border-radius: 999px; background: #1877F2; display: flex; align-items: center; justify-content: center;"><svg width="24" height="24" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M14 8h3V4h-3c-3.3 0-5 1.9-5 5v3H6v4h3v6h4v-6h3.2l.8-4H13V9c0-.7.3-1 1-1Z"/></svg></span>Facebook</a>
-<a href="mailto:mc.chanminh@gmail.com" target="_blank" rel="noopener" aria-label="Liên hệ" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #E1E1E1; font-size: 11px; font-weight: 700;"><span style="width: 44px; height: 44px; border-radius: 999px; background: #0068FF; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 900;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14"></rect><path d="m3 6 9 7 9-7"></path></svg></span>Email</a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mc.chanminh%40gmail.com" target="_blank" rel="noopener" aria-label="Liên hệ" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #E1E1E1; font-size: 11px; font-weight: 700;"><span style="width: 44px; height: 44px; border-radius: 999px; background: #0068FF; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 900;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14"></rect><path d="m3 6 9 7 9-7"></path></svg></span>Email</a>
 <a href="#dat-lich" aria-label="Đặt lịch" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #FFFFFF; font-size: 11px; font-weight: 800;"><span style="width: 44px; height: 44px; border-radius: 999px; background: #FFFFFF; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><line x1="3" y1="10" x2="21" y2="10"></line><line x1="8" y1="3" x2="8" y2="7"></line><line x1="16" y1="3" x2="16" y2="7"></line></svg></span>Đặt lịch</a>
 </div>
 <!-- ===== FLOATING CONTACT ===== -->
@@ -621,7 +629,6 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 </header>
 
 <sc-if value="{{pg.home}}" hint-placeholder-val="{{ true }}"><div class="pgfade">
-<div class="home-brand-stamp" aria-label="Chấn Minh — Connecting Moments, Creating Impact"><img src="./assets/logo-emblem.png" alt="Logo Chấn Minh"><div><strong>CHẤN MINH</strong><span>CONNECTING MOMENTS<br>CREATING IMPACT</span></div></div>
 <div style="background: #FFFFFF; color: #0A0A0A;">
 <!-- ===== 01 SHOWREEL (hero) ===== -->
 <section class="wrap" id="showreel" style="max-width: 1320px; width: 100%; margin: 0 auto; padding: 36px 40px 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px;">
@@ -1114,17 +1121,17 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px;"><label for="f-note" style="font-size: 12px; font-weight: 800; letter-spacing: 1px;">GHI CHÚ</label><textarea id="f-note" value="{{f.note}}" onInput="{{f.onNote}}" placeholder="Khung giờ, khách quốc tế, yêu cầu trang phục, kịch bản agency đã có hay chưa…" style="min-height: 80px; padding: 12px 14px; border-radius: 0; border: 1px solid #E1E1E1; font-size: 15px; font-family: inherit; resize: vertical; background: #FFFFFF; color: #0A0A0A;"></textarea></div>
 <sc-if value="{{f.hasErr}}" hint-placeholder-val="{{ false }}"><span role="alert" style="font-size: 14px; color: #A3361A; font-weight: 700;">{{f.err}}</span></sc-if>
-<button class="cm-btn cm-b cm-arrow" type="button" onClick="{{f.submit}}" style="min-height: 58px; border: none; border-radius: 0; background: #0A0A0A; color: #FFFFFF; font-size: 16px; font-weight: 800; letter-spacing: 1px;">GỬI YÊU CẦU QUA EMAIL</button>
-<span style="font-size: 12px; color: #5E5E5E; text-align: center;">Nội dung form được soạn sẵn và chuyển vào email của Chấn Minh của Chấn Minh (0937 700 121) · Thông tin chỉ dùng để tư vấn sự kiện.</span>
+<button class="cm-btn cm-b cm-arrow" type="button" onClick="{{f.submit}}" disabled="{{f.sending}}" style="min-height: 58px; border: none; border-radius: 0; background: #0A0A0A; color: #FFFFFF; font-size: 16px; font-weight: 800; letter-spacing: 1px;">{{f.submitLabel}}</button>
+<span style="font-size: 12px; color: #5E5E5E; text-align: center;">Yêu cầu được gửi trực tiếp trên website. Thông tin chỉ dùng để tư vấn sự kiện.</span>
 </div>
 </sc-if>
 <sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; flex-direction: column; gap: 18px; padding: 16px 4px;">
 <span style="width: 64px; height: 64px; border-radius: 999px; background: #0A0A0A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 28px;">✓</span>
 <h3 style="margin: 0; font-family: 'MHead', 'Montserrat', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.15;">Cảm ơn {{f.name}}</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #5E5E5E;">Chấn Minh đã nhận yêu cầu của anh chị. Zalo đã mở khung chat với Chấn Minh và nội dung yêu cầu đã được <strong>sao chép sẵn</strong>. Anh chị chỉ cần <strong>dán và gửi</strong>.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #5E5E5E;">Yêu cầu đã được hệ thống tiếp nhận. Chấn Minh sẽ liên hệ lại qua thông tin anh chị cung cấp.</p>
 <pre style="margin: 0; white-space: pre-wrap; font-family: inherit; font-size: 13px; line-height: 1.6; background: #FFFFFF; border: 1px solid #E1E1E1; border-radius: 0; padding: 14px; color: #0A0A0A;">{{f.msg}}</pre>
-<div style="display: flex; gap: 10px; flex-wrap: wrap;"><a class="cm-btn cm-b cm-arrow" href="https://zalo.me/0937700121" target="_blank" rel="noopener" style="text-decoration: none; background: #0A0A0A; color: #FFFFFF; font-weight: 800; font-size: 14px; padding: 14px 22px; border-radius: 0;">MỞ LẠI ZALO</a><button type="button" onClick="{{f.copyMsg}}" style="min-height: 48px; padding: 0 20px; border-radius: 0; border: 1px solid #0A0A0A; background: transparent; color: #0A0A0A; font-size: 14px; font-weight: 700;">Sao chép lại nội dung</button><button type="button" onClick="{{f.reset}}" style="min-height: 48px; padding: 0 20px; border-radius: 0; border: 1px solid #0A0A0A; background: transparent; color: #0A0A0A; font-size: 14px; font-weight: 700;">Gửi yêu cầu khác</button></div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap;"><a class="cm-btn cm-b cm-arrow" href="https://zalo.me/0937700121" target="_blank" rel="noopener" style="text-decoration: none; background: #0A0A0A; color: #FFFFFF; font-weight: 800; font-size: 14px; padding: 14px 22px; border-radius: 0;">LIÊN HỆ ZALO</a><button type="button" onClick="{{f.copyMsg}}" style="min-height: 48px; padding: 0 20px; border-radius: 0; border: 1px solid #0A0A0A; background: transparent; color: #0A0A0A; font-size: 14px; font-weight: 700;">Sao chép lại nội dung</button><button type="button" onClick="{{f.reset}}" style="min-height: 48px; padding: 0 20px; border-radius: 0; border: 1px solid #0A0A0A; background: transparent; color: #0A0A0A; font-size: 14px; font-weight: 700;">Gửi yêu cầu khác</button></div>
 </div>
 </sc-if>
 </div>
@@ -1158,7 +1165,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px;"><label for="mt-note" style="font-size: 12px; font-weight: 800; letter-spacing: 1px;">MUỐN TRAO ĐỔI VỀ</label><textarea id="mt-note" value="{{mt.note}}" rows="3" onInput="{{mt.onNote}}" placeholder="Ví dụ: timeline chương trình, kịch bản, phương án dẫn song ngữ, phần mở màn…" style="min-height: 48px; padding: 0 14px; border-radius: 0; border: 1px solid #E1E1E1; font-size: 15px; background: #FFFFFF; color: #0A0A0A; font-family: inherit; box-sizing: border-box; width: 100%; padding: 12px 14px; resize: vertical;"></textarea></div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px;"><button type="button" onClick="{{mt.send}}" class="cm-btn cm-b cm-arrow" style="border: none; background: #0068FF; color: #FFFFFF; font-weight: 800; font-size: 14px; letter-spacing: 1px; padding: 16px 24px; border-radius: 0; cursor: pointer; font-family: inherit; display: inline-flex; align-items: center;">GỬI LỊCH HẸN QUA EMAIL</button><span style="font-size: 13px; color: #5E5E5E;">Không bắt buộc điền đủ, Chấn Minh sẽ hỏi thêm khi cần.</span></div>
-<sc-if value="{{mt.sent}}" hint-placeholder-val="{{ false }}"><div style="border-left: 3px solid #0A0A0A; background: #F2F2F2; padding: 14px 16px; font-size: 14px; line-height: 1.6;">Thông tin đã được sao chép. Anh chị dán vào email của Chấn Minh vừa mở để gửi cho Chấn Minh.</div></sc-if>
+<sc-if value="{{mt.sent}}" hint-placeholder-val="{{ false }}"><div style="border-left: 3px solid #0A0A0A; background: #F2F2F2; padding: 14px 16px; font-size: 14px; line-height: 1.6;">Gmail được mở với nội dung hẹn gặp soạn sẵn. Anh chị kiểm tra rồi bấm Gửi trong Gmail. Nếu chưa đăng nhập, vui lòng đăng nhập tài khoản Google.</div></sc-if>
 </div>
 </div>
 </section>
@@ -1228,8 +1235,8 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 <div style="display: flex; flex-direction: column; gap: 20px;">
 <h2 class="h2" style="margin: 0; font-family: 'MHead', 'Montserrat', sans-serif; font-weight: 500; font-size: clamp(22px, 5.2vw, 37px); line-height: 1.45;"><span style="display: block; white-space: nowrap;">Một sự kiện của bạn.</span><span style="display: block; white-space: nowrap; margin-top: 8px; font-style: italic; color: #FFFFFF;">Một dấu ấn cùng Chấn Minh.</span></h2>
 <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-<a class="cm-btn cm-w cm-arrow" href="mailto:mc.chanminh@gmail.com" target="_blank" rel="noopener" style="text-decoration: none; background: #FFFFFF; color: #0A0A0A; font-weight: 800; font-size: 15px; padding: 16px 26px; border-radius: 0;">GỬI EMAIL</a>
-<a href="mailto:mc.chanminh@gmail.com" style="text-decoration: none; border: 1px solid #E1E1E1; color: #FFFFFF; font-weight: 700; font-size: 15px; padding: 15px 24px; border-radius: 0;">mc.chanminh@gmail.com</a>
+<a class="cm-btn cm-w cm-arrow" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mc.chanminh%40gmail.com" target="_blank" rel="noopener" style="text-decoration: none; background: #FFFFFF; color: #0A0A0A; font-weight: 800; font-size: 15px; padding: 16px 26px; border-radius: 0;">GỬI EMAIL</a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mc.chanminh%40gmail.com" style="text-decoration: none; border: 1px solid #E1E1E1; color: #FFFFFF; font-weight: 700; font-size: 15px; padding: 15px 24px; border-radius: 0;">mc.chanminh@gmail.com</a>
 </div>
 </div>
 </div>
@@ -1237,7 +1244,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 <div style="display: flex; flex-direction: column; gap: 10px;"><span style="font-size: 12px; letter-spacing: 2px; font-weight: 800; color: #FFFFFF;">GIỚI THIỆU</span><a href="#ve-chan-minh" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Câu chuyện</a><a href="#vi-sao" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Vì sao chọn Chấn Minh</a><a href="#blog" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Blog</a><a href="https://drive.google.com/file/d/1bsRcm-__OXMWuf11useDPPJOE8026oU6/view?usp=drive_link" target="_blank" rel="noopener" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Tải Profile PDF</a></div>
 <div style="display: flex; flex-direction: column; gap: 10px;"><span style="font-size: 12px; letter-spacing: 2px; font-weight: 800; color: #FFFFFF;">VIDEO</span><a href="#player" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Best Moments</a><a href="#vs-repeat" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Đồng hành nhiều lần</a><a href="#vs-emo" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Không chỉ là thể thao</a><a href="#vs-job" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Hành trình làm nghề</a><a href="#show" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Hình ảnh</a></div>
 <div style="display: flex; flex-direction: column; gap: 10px;"><span style="font-size: 12px; letter-spacing: 2px; font-weight: 800; color: #FFFFFF;">DỊCH VỤ</span><a href="#ho-so" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Chân dung MC</a><a href="#trang-phuc" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Trang phục &amp; nước hoa</a><a href="#bao-gia" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Báo giá</a><a href="#faq" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Hỏi đáp</a></div>
-<div style="display: flex; flex-direction: column; gap: 10px; color: #E1E1E1;"><span style="font-size: 12px; letter-spacing: 2px; font-weight: 800; color: #FFFFFF;">LIÊN HỆ</span><a href="#dat-lich" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Gửi yêu cầu</a><a href="mailto:mc.chanminh@gmail.com" target="_blank" rel="noopener" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Email: mc.chanminh@gmail.com</a><a href="https://zalo.me/0937700121" target="_blank" rel="noopener" class="ul fmail" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Zalo: 0937 700 121</a><a href="https://www.facebook.com/profile.php?id=100075965346162&amp;locale=vi_VN" target="_blank" rel="noopener" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Fanpage</a><a href="https://www.facebook.com/englishmc46?locale=vi_VN" target="_blank" rel="noopener" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Facebook</a><a href="https://www.youtube.com/@chanminh6499" target="_blank" rel="noopener" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">YouTube</a><a href="https://www.tiktok.com/@chanminh.tik" target="_blank" rel="noopener" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">TikTok</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; color: #E1E1E1;"><span style="font-size: 12px; letter-spacing: 2px; font-weight: 800; color: #FFFFFF;">LIÊN HỆ</span><a href="#dat-lich" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Gửi yêu cầu</a><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mc.chanminh%40gmail.com" target="_blank" rel="noopener" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Email: mc.chanminh@gmail.com</a><a href="https://zalo.me/0937700121" target="_blank" rel="noopener" class="ul fmail" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Zalo: 0937 700 121</a><a href="https://www.facebook.com/profile.php?id=100075965346162&amp;locale=vi_VN" target="_blank" rel="noopener" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Fanpage</a><a href="https://www.facebook.com/englishmc46?locale=vi_VN" target="_blank" rel="noopener" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">Facebook</a><a href="https://www.youtube.com/@chanminh6499" target="_blank" rel="noopener" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">YouTube</a><a href="https://www.tiktok.com/@chanminh.tik" target="_blank" rel="noopener" class="ul" style="text-decoration: none; color: #E1E1E1; align-self: flex-start;">TikTok</a></div>
 </div>
 </div>
 <div aria-hidden="true" style="font-family: 'MHead', 'Montserrat', sans-serif; font-weight: 500; font-size: min(11vw, 170px); line-height: 0.82; padding-top: 0.14em; text-align: center; letter-spacing: -1px; color: rgba(255,255,255,0.07); margin-top: 60px; white-space: nowrap; overflow: hidden;" class="bigfoot">CHẤN MINH<span style="color: #FFFFFF;">.</span></div>
@@ -1374,7 +1381,7 @@ class Component extends DCLogic {
         var st = self.state, code = (st.rvVcode || {})[target];
         var msg = ['LƯU VOUCHER · MC CHẤN MINH', '— Mã: ' + code, '— Quà: ' + got, '— Khách: ' + (st.rvN || '') + ' · ' + (st.rvC || ''), '— Ký hợp đồng / đặt cọc trước: ' + (exp ? dmy(exp) : ''), '— Hiệu lực sau khi đánh giá được duyệt.'].join('\n');
         try { navigator.clipboard.writeText(msg); } catch (e) {}
-        try { window.open('mailto:mc.chanminh@gmail.com', '_blank', 'noopener'); } catch (e) {}
+        try { window.open('https://mail.google.com/mail/?view=cm&fs=1&to=mc.chanminh%40gmail.com&body=' + encodeURIComponent(typeof msg === 'string' ? msg : ''), '_blank', 'noopener'); } catch (e) {}
         var S = Object.assign({}, st.rvSaved); S[target] = true; set({ rvSaved: S });
       },
       leftText: 'Còn ' + left + '/' + SPIN_LIMIT + ' lượt trong ' + SPIN_DAYS + ' ngày', spinning: spinning, spun: !!got, notSpun: !got, prize: got || '',
@@ -1911,9 +1918,11 @@ class Component extends DCLogic {
       name: s.fName, phone: s.fPhone, email: s.fEmail, date: s.fDate, type: s.fType, guests: s.fGuests, prov: s.fProv, venue: s.fVenue, budget: s.fBudget, note: s.fNote, dateText: dateText, fixed: s.fBudgetMode === 'fixed',
       onName: fset('fName'), onPhone: fset('fPhone'), onEmail: fset('fEmail'), onDate: fset('fDate'), onType: fset('fType'), onGuests: fset('fGuests'), onProv: fset('fProv'), onVenue: fset('fVenue'), onBudget: fset('fBudget'), onNote: fset('fNote'),
       bdName: bd('fName'), bdPhone: bd('fPhone'), bdEmail: s.tried && emailBad ? '#A3361A' : '#E1E1E1', bdDate: bd('fDate'), bdType: bd('fType'), bdGuests: bd('fGuests'), bdProv: bd('fProv'), isOther: s.fType === 'other', typeOther: s.fTypeOther, onTypeOther: fset('fTypeOther'), bdTypeOther: bd('fTypeOther'), bdLang: bd('fLang'), bdBudget: bd('fBudget'),
-      err: s.fErr, hasErr: !!s.fErr,
+      err: s.fErr, hasErr: !!s.fErr, sending: !!s.fSending, submitLabel: s.fSending ? 'ĐANG GỬI…' : 'GỬI YÊU CẦU',
       submit: async function () {
+        if (self.state.fSending) return;
         var miss = need.filter(function (n) { return n[2]; }).map(function (n) { return n[1]; });
+        if (!String(s.fName || '').trim() || digits < 9 || !s.fType) { set({ tried: true, fErr: 'Vui lòng nhập tên, số điện thoại và loại chương trình.' }); return; }
         if (emailBad) { set({ tried: true, fErr: 'Email chưa đúng định dạng (có thể để trống).' }); return; }
         var tl = { anniv: 'Kỷ niệm thành lập công ty', yep: 'Year End Party', gala: 'Gala Dinner', trip: 'Company Trip (Welcome + Team building + Gala)', team: 'Team Building', sport: 'Sport Day', conf: 'Hội nghị & Hội thảo', cere: 'Khai trương & Ra mắt', other: s.fTypeOther };
         var jn = function (a, sep) { return a.filter(function (x) { return String(x || '').trim(); }).join(sep); };
@@ -1925,13 +1934,14 @@ class Component extends DCLogic {
         var msg = lines.join('\n');
         try { navigator.clipboard.writeText(msg); } catch (e) {}
         try {
+          set({ fSending: true, fErr: '' });
           var resp = await fetch('/api/submit-lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
             name: s.fName, phone: s.fPhone, email: s.fEmail, eventType: tl[s.fType] || s.fType || '', eventDate: s.fDate || null,
-            guests: s.fGuests, city: s.fProv, venue: s.fVenue, language: ((typeof langLabel !== 'undefined' && langLabel[s.fLang]) || s.fLang || ''), note: s.fNote
+            guests: s.fGuests, city: s.fProv, venue: s.fVenue, language: ((typeof langLabel !== 'undefined' && langLabel[s.fLang]) || s.fLang || ''), note: msg
           }) });
           if (!resp.ok) { var apiErr = await resp.json().catch(function(){ return {}; }); throw new Error(apiErr.error || 'Không thể gửi yêu cầu lúc này'); }
-          set({ sent: true, fErr: '', fMsg: msg });
-        } catch (e) { set({ tried: true, fErr: e.message || 'Không thể gửi yêu cầu lúc này. Vui lòng thử lại.' }); }
+          set({ sent: true, fSending: false, fErr: '', fMsg: msg });
+        } catch (e) { set({ fSending: false, tried: true, fErr: e.message || 'Không thể gửi yêu cầu lúc này. Vui lòng thử lại.' }); }
       },
       msg: s.fMsg || '',
       copyMsg: function () { try { navigator.clipboard.writeText(self.state.fMsg || ''); } catch (e) {} set({ fCopied: true }); },
@@ -1988,7 +1998,7 @@ class Component extends DCLogic {
         { title: 'BÁO GIÁ', links: [L('Báo giá', 'Theo thông tin sự kiện hoặc ngân sách', 'service', 'bao-gia'), L('Hỏi đáp', 'Đặt cọc, di chuyển, ngôn ngữ', 'service', 'faq')] }] },
       { key: 'contact', label: 'LIÊN HỆ', kicker: 'LIÊN HỆ', title: 'Gửi yêu cầu', intro: 'Ngày, địa điểm, số khách.', allLabel: 'Đặt lịch', cols: [
         { title: 'ĐẶT LỊCH', links: [L('Gửi yêu cầu', 'Form ngắn, một phút', 'contact', 'dat-lich'), L('Hẹn gặp trao đổi', 'Online hoặc gặp trực tiếp', 'contact', 'hen-gap')] },
-        { title: 'TRỰC TIẾP', links: [ext('Zalo', '0937 700 121', 'mailto:mc.chanminh@gmail.com'), L('Mạng xã hội', 'YouTube · TikTok · Facebook', 'contact', 'lien-he')] }] }
+        { title: 'TRỰC TIẾP', links: [ext('Zalo', '0937 700 121', 'https://zalo.me/0937700121'), L('Mạng xã hội', 'YouTube · TikTok · Facebook', 'contact', 'lien-he')] }] }
     ];
     menuDefs.forEach(function (m) { m.nCols = m.cols.length; m.goAll = goPage(m.key, ''); });
     var menu = menuDefs.map(function (m) { var open = s.menu === m.key; var cur = s.page === m.key; return { label: m.label, isVideo: !!m.isVideo, notVideo: !m.isVideo, open: open, rot: open ? '180deg' : '0deg', fg: open || cur ? '#FFFFFF' : '#E1E1E1', bg: 'transparent', line: cur ? '#FFFFFF' : (open ? '#5E5E5E' : 'transparent'),
@@ -2174,7 +2184,7 @@ class Component extends DCLogic {
               '— Thời gian mong muốn: ' + jn([s.mtSlot, md], ' · '), '— Người liên hệ: ' + jn([s.mtName, s.mtPhone], ' · '), '— Doanh nghiệp / Agency: ' + (s.mtCo || ''), '— Nội dung: ' + (s.mtNote || '')].filter(function (l) { return !/: $/.test(l); });
             var msg = lines.join('\n');
             try { navigator.clipboard.writeText(msg); } catch (e) {}
-            try { window.open('mailto:mc.chanminh@gmail.com', '_blank', 'noopener'); } catch (e) {}
+            try { window.open('https://mail.google.com/mail/?view=cm&fs=1&to=mc.chanminh%40gmail.com&body=' + encodeURIComponent(typeof msg === 'string' ? msg : ''), '_blank', 'noopener'); } catch (e) {}
             self.setState({ mtSent: true });
           }
         };
