@@ -1904,7 +1904,7 @@ class Component extends DCLogic {
       onName: fset('fName'), onPhone: fset('fPhone'), onEmail: fset('fEmail'), onDate: fset('fDate'), onType: fset('fType'), onGuests: fset('fGuests'), onProv: fset('fProv'), onVenue: fset('fVenue'), onBudget: fset('fBudget'), onNote: fset('fNote'),
       bdName: bd('fName'), bdPhone: bd('fPhone'), bdEmail: s.tried && emailBad ? '#A3361A' : '#E1E1E1', bdDate: bd('fDate'), bdType: bd('fType'), bdGuests: bd('fGuests'), bdProv: bd('fProv'), isOther: s.fType === 'other', typeOther: s.fTypeOther, onTypeOther: fset('fTypeOther'), bdTypeOther: bd('fTypeOther'), bdLang: bd('fLang'), bdBudget: bd('fBudget'),
       err: s.fErr, hasErr: !!s.fErr,
-      submit: function () {
+      submit: async function () {
         var miss = need.filter(function (n) { return n[2]; }).map(function (n) { return n[1]; });
         if (emailBad) { set({ tried: true, fErr: 'Email chưa đúng định dạng (có thể để trống).' }); return; }
         var tl = { anniv: 'Kỷ niệm thành lập công ty', yep: 'Year End Party', gala: 'Gala Dinner', trip: 'Company Trip (Welcome + Team building + Gala)', team: 'Team Building', sport: 'Sport Day', conf: 'Hội nghị & Hội thảo', cere: 'Khai trương & Ra mắt', other: s.fTypeOther };
