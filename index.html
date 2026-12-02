@@ -1125,7 +1125,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 <div style="display: flex; flex-direction: column; gap: 8px;"><label for="f-note" style="font-size: 12px; font-weight: 800; letter-spacing: 1px;">GHI CHÚ</label><textarea id="f-note" value="{{f.note}}" onInput="{{f.onNote}}" placeholder="Khung giờ, khách quốc tế, yêu cầu trang phục, kịch bản agency đã có hay chưa…" style="min-height: 80px; padding: 12px 14px; border-radius: 0; border: 1px solid #E1E1E1; font-size: 15px; font-family: inherit; resize: vertical; background: #FFFFFF; color: #0A0A0A;"></textarea></div>
 <sc-if value="{{f.hasErr}}" hint-placeholder-val="{{ false }}"><span role="alert" style="font-size: 14px; color: #A3361A; font-weight: 700;">{{f.err}}</span></sc-if>
 <button class="cm-btn cm-b cm-arrow" type="button" onClick="{{f.submit}}" disabled="{{f.sending}}" style="min-height: 58px; border: none; border-radius: 0; background: #0A0A0A; color: #FFFFFF; font-size: 16px; font-weight: 800; letter-spacing: 1px;">{{f.submitLabel}}</button>
-<span style="font-size: 12px; color: #5E5E5E; text-align: center;">Yêu cầu được gửi trực tiếp trên website. Thông tin chỉ dùng để tư vấn sự kiện.</span>
+<span style="font-size: 12px; color: #5E5E5E; text-align: center;">Nội dung form được soạn sẵn và chuyển vào email của Chấn Minh (0937 700 121) · Thông tin chỉ dùng để tư vấn sự kiện.</span>
 </div>
 </sc-if>
 <sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
@@ -1921,7 +1921,7 @@ class Component extends DCLogic {
       name: s.fName, phone: s.fPhone, email: s.fEmail, date: s.fDate, type: s.fType, guests: s.fGuests, prov: s.fProv, venue: s.fVenue, budget: s.fBudget, note: s.fNote, dateText: dateText, fixed: s.fBudgetMode === 'fixed',
       onName: fset('fName'), onPhone: fset('fPhone'), onEmail: fset('fEmail'), onDate: fset('fDate'), onType: fset('fType'), onGuests: fset('fGuests'), onProv: fset('fProv'), onVenue: fset('fVenue'), onBudget: fset('fBudget'), onNote: fset('fNote'),
       bdName: bd('fName'), bdPhone: bd('fPhone'), bdEmail: s.tried && emailBad ? '#A3361A' : '#E1E1E1', bdDate: bd('fDate'), bdType: bd('fType'), bdGuests: bd('fGuests'), bdProv: bd('fProv'), isOther: s.fType === 'other', typeOther: s.fTypeOther, onTypeOther: fset('fTypeOther'), bdTypeOther: bd('fTypeOther'), bdLang: bd('fLang'), bdBudget: bd('fBudget'),
-      err: s.fErr, hasErr: !!s.fErr, sending: !!s.fSending, submitLabel: s.fSending ? 'ĐANG GỬI…' : 'GỬI YÊU CẦU',
+      err: s.fErr, hasErr: !!s.fErr, sending: !!s.fSending, submitLabel: s.fSending ? 'ĐANG GỬI…' : 'GỬI YÊU CẦU QUA EMAIL',
       submit: async function () {
         if (self.state.fSending) return;
         var miss = need.filter(function (n) { return n[2]; }).map(function (n) { return n[1]; });
