@@ -46,7 +46,7 @@ select option{color:#0A0A0A}
 /* căn chữ ngay ngắn toàn web */
 p,[style*="line-height: 1.6;"],[style*="line-height: 1.65;"],[style*="line-height: 1.7;"],[style*="line-height: 1.75;"],[style*="line-height: 1.8;"]{text-align:justify;text-justify:inter-word;hyphens:none}
 h1,h2,h3,.h2,.hero-tag{text-wrap:balance}
-@media (max-width: 600px){p,[style*="line-height: 1.6;"],[style*="line-height: 1.65;"],[style*="line-height: 1.7;"],[style*="line-height: 1.75;"],[style*="line-height: 1.8;"]{text-align:left}}
+@media (max-width: 600px){p,[style*="line-height: 1.6;"],[style*="line-height: 1.65;"],[style*="line-height: 1.7;"],[style*="line-height: 1.75;"],[style*="line-height: 1.8;"]{text-align:justify;text-justify:inter-word}}
 .pdfbox{position:relative;overflow:visible}
 .pdfbox::before{content:"";position:absolute;inset:7px -9px -9px 7px;border:1.5px solid #0A0A0A;pointer-events:none}
 .pdfbox:hover{transform:translate(3px,3px)}
@@ -245,6 +245,10 @@ a:hover{color:inherit;opacity:.85}
 [style*="MQuote"]{font-weight:500!important;font-style:normal!important;line-height:1.55!important;letter-spacing:0!important}
 [style*="MQuote"] *{font-style:normal!important}
 em,i{font-style:normal}
+/* Keep long-form copy aligned cleanly on both edges across every page. */
+p,[class*="desc"],[class*="description"],[class*="intro"],[style*="MQuote"]{text-align:justify!important;text-justify:inter-word}
+/* Video headline is a single visual lockup at every viewport. */
+#showreel+section .reelcap{white-space:nowrap!important;text-align:left!important}
 .cm-btn{position:relative!important;border-radius:0!important;text-transform:uppercase!important;letter-spacing:.8px!important;font-weight:800!important;overflow:visible!important}
 .cm-btn::before{content:"";position:absolute;inset:3px -3px -3px 3px;border:1px solid;pointer-events:none}
 .cm-w::before{border-color:#FFFFFF}
