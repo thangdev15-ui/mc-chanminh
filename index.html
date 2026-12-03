@@ -272,6 +272,13 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 </style>
 </helmet>
 <style id="cm-mobile-art">
+/* Keep the mobile reading order; place the portrait beside the copy on desktop. */
+@media (min-width:768px){
+  #ve-chan-minh>.wrap.g12.sec{row-gap:26px!important}
+  #ve-chan-minh>.wrap.g12.sec>div{display:contents!important}
+  #ve-chan-minh>.wrap.g12.sec>div>*{grid-column:6 / span 7}
+  #ve-chan-minh>.wrap.g12.sec>div>.about-portrait{grid-column:1 / span 5;grid-row:1 / span 8;align-self:start}
+}
 /* Chấn Minh mobile edition. All overrides are restricted to <=767px.
    Desktop markup, content, behaviour and styles are deliberately shared. */
 @media (max-width:767px){
@@ -2190,7 +2197,8 @@ class Component extends DCLogic {
               '— Thời gian mong muốn: ' + jn([s.mtSlot, md], ' · '), '— Người liên hệ: ' + jn([s.mtName, s.mtPhone], ' · '), '— Doanh nghiệp / Agency: ' + (s.mtCo || ''), '— Nội dung: ' + (s.mtNote || '')].filter(function (l) { return !/: $/.test(l); });
             var msg = lines.join('\n');
             try { navigator.clipboard.writeText(msg); } catch (e) {}
-            try { window.open('https://mail.google.com/mail/?view=cm&fs=1&to=mc.chanminh%40gmail.com&body=' + encodeURIComponent(typeof msg === 'string' ? msg : ''), '_blank', 'noopener'); } catch (e) {}
+            var subject = 'Hẹn gặp trao đổi với MC Chấn Minh';
+            try { window.open('https://mail.google.com/mail/?view=cm&fs=1&to=mc.chanminh%40gmail.com&su=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(typeof msg === 'string' ? msg : ''), '_blank', 'noopener'); } catch (e) {}
             self.setState({ mtSent: true });
           }
         };
