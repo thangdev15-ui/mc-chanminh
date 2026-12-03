@@ -408,7 +408,8 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
   #ve-chan-minh>.wrap:last-child>.g2>div{min-height:190px!important}
   #ve-chan-minh>.wrap:last-child>.g2 .padcard{padding:16px!important;gap:9px!important}
   #ve-chan-minh>.wrap:last-child>.g2 .padcard>span:last-child{font-size:14px!important;line-height:1.4!important}
-  #ve-chan-minh>.wrap:last-child>.g2>div:has(img){min-height:0!important;aspect-ratio:4/3}
+  #ve-chan-minh>.wrap:last-child>.g2>div:has(>img){display:block!important;order:2!important;min-height:0!important;aspect-ratio:4/3!important;overflow:hidden!important}
+  #ve-chan-minh>.wrap:last-child>.g2>div:has(>img)>img{display:block!important;visibility:visible!important;opacity:1!important;width:100%!important;height:100%!important;object-fit:cover!important}
   #ve-chan-minh>.wrap:last-child>.g2 .padcard{min-height:0!important;padding:24px!important}
   #ve-chan-minh>.wrap:last-child>.g2 .padcard>span:last-child{font-size:18px!important;line-height:1.55!important;text-align:left!important}
   #ve-chan-minh>.wrap:last-child>.g3>div{width:100%;min-width:0}
@@ -420,6 +421,8 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
   #ve-chan-minh>.wrap:last-child>.g5>div{padding:14px!important}
   #ve-chan-minh>.wrap:last-child>.g3{grid-template-columns:minmax(0,1fr)!important;gap:20px!important}
   #ve-chan-minh>.wrap:last-child>.g3>div>div{padding:14px!important}
+  #ho-so .scoregrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  #ho-so .scoregrid>div{aspect-ratio:1!important;justify-content:center!important;padding:12px 8px!important}
   .toprow{gap:12px!important;align-items:flex-start!important}
   .toprow>span{font-size:12px!important}
   #video>.wrap{gap:24px!important}
@@ -492,6 +495,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 #showreel+section .reelcap{white-space:nowrap!important;font-size:clamp(11px,1.7vw,24px)!important;max-width:none!important}
 #showreel+section .reelcap{display:block!important;width:max-content!important;max-width:none!important;white-space:nowrap!important;font-size:clamp(10px,1.45vw,22px)!important;letter-spacing:-.2px!important}
 #showreel+section .soundbtn{z-index:4!important;display:flex!important;visibility:visible!important;opacity:1!important}
+#video div[style*="linear-gradient(120deg, #0A0A0A, #0A0A0A)"]{display:none!important}
 #dat-lich,#hen-gap{scroll-margin-top:84px!important;scroll-margin-bottom:92px!important}
 @media (max-width:359px){
   #ho-so>.wrap>.g2{grid-template-columns:1fr!important}
@@ -659,7 +663,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 40%; background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.65) 100%); pointer-events: none;"></div>
 <div class="reelcapwrap" style="position: absolute; left: 32px; bottom: 28px; display: flex; flex-direction: column; gap: 4px; color: #FFFFFF;"><span style="font-size: 12px; letter-spacing: 2.5px; font-weight: 700; color: #FFFFFF;">BEST MOMENTS 2026</span><span class="reelcap" style="font-family: 'MHead', 'Montserrat', sans-serif; font-size: 24px; ">Kết nối khoảnh khắc, tạo nên dấu ấn.</span></div>
 <a href="https://youtu.be/F_RGMbjN_U0" target="_blank" rel="noopener" class="ytbtn" style="display:none; position: absolute; right: 28px; top: 24px; min-height: 40px; background: rgba(10,10,10,0.78); border: 1px solid #5E5E5E; color: #FFFFFF; border-radius: 0; padding: 0 16px; font-size: 13px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 8px;">YouTube ↗</a>
-<button class="soundbtn" type="button" onClick="{{toggleSound}}" aria-label="{{soundLabel}}" style="position: absolute; right: 28px; bottom: 28px; min-height: 48px; background: rgba(10,10,10,0.85); border: 1px solid #FFFFFF; color: #FFFFFF; border-radius: 0; padding: 0 20px; font-size: 14px; font-weight: 800; display: flex; align-items: center; gap: 8px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="{{soundPath}}"></path></svg>{{soundLabel}}</button>
+<button class="soundbtn" type="button" onClick="{{togglePlayback}}" aria-label="{{pauseLabel}}" style="position: absolute; right: 28px; bottom: 28px; min-height: 48px; background: rgba(10,10,10,0.85); border: 1px solid #FFFFFF; color: #FFFFFF; border-radius: 0; padding: 0 20px; font-size: 14px; font-weight: 800; display: flex; align-items: center; gap: 8px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="{{pausePath}}"></path></svg>{{pauseLabel}}</button>
 </div>
 </section>
 </div>
@@ -889,7 +893,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 <div style="display: flex; justify-content: space-between; font-size: 14px; color: #5E5E5E;"><span>Sang trọng, tiết chế</span><span>Bùng nổ, hài hước</span></div>
 </div>
 <div style="border-top: 1px solid #E1E1E1; padding-top: 20px; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: 12px; letter-spacing: 2px; font-weight: 800; color: #5E5E5E;">NHỊP CHƯƠNG TRÌNH ĐỀ XUẤT</span><span style="font-size: 13px; color: #5E5E5E;">Thang điểm minh hoạ từ lựa chọn của anh chị, không phải điểm đánh giá.</span></div>
-<div class="g4" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;">
+<div class="g4 scoregrid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;">
 <sc-for list="{{rings}}" as="r" hint-placeholder-count="4">
 <div style="display: flex; flex-direction: column; align-items: center; gap: 8px; background: #0A0A0A; color: #FFFFFF; border-radius: 0; padding: 18px 8px 16px;">
 <div style="position: relative; width: 84px; height: 84px;"><svg width="84" height="84" viewBox="0 0 84 84" style="display: block; transform: rotate(-90deg);"><circle cx="42" cy="42" r="34" fill="none" stroke="#5E5E5E" stroke-width="6"></circle><circle cx="42" cy="42" r="34" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="{{r.dash}}"></circle></svg><span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: 'MHead', 'Montserrat', sans-serif; font-weight: 500; font-size: 21px;">{{r.val}}</span></div>
@@ -1276,7 +1280,7 @@ class Component extends DCLogic {
       page: 'home', menu: '', blogPost: '', blogCat: 'all', q: '', fEv: [], fInd: [], xLang: [], exLim: 9, cmd: false, cmdQ: '', logosOpen: false, logoQ: '', galId: '', galI: 0,
       mEv: 'yep', mEvOther: '', mVibe: 70, mLang: 'bi',
       cat: 'gala', oView: '', oImg: 0, oPick: '', scent: '', scentWant: '',
-      vChip: 'all', vJob: 'all', vSel: 0, faq: 0, saved: {}, reviews: {}, sound: false,
+      vChip: 'all', vJob: 'all', vSel: 0, faq: 0, saved: {}, reviews: {}, sound: false, reelPaused: false,
       zaloOpen: false, role: 'client', fCo: '', fAgency: '', fBrand: '', fName: '', fPhone: '', fEmail: '', fDate: '', fType: '', fGuests: '', fProv: '', fVenue: '', fLang: '', fBudgetMode: '', fBudget: '', fNote: '', fTypeOther: '', tried: false, fErr: '', sent: false
     };
   }
@@ -2305,8 +2309,11 @@ class Component extends DCLogic {
 
       soundLabel: s.sound ? 'Tắt tiếng' : 'Bật tiếng',
       soundPath: s.sound ? 'M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14' : 'M23 9l-6 6M17 9l6 6',
+      pauseLabel: s.reelPaused ? 'Phát video' : 'Tạm dừng',
+      pausePath: s.reelPaused ? 'M8 5v14l11-7z' : 'M7 5h4v14H7zm6 0h4v14h-4z',
       heroReady: function () { ytWatch(); ytCmd('mute'); ytCmd('setPlaybackQuality', ['hd1080']); ytCmd('playVideo'); if (self.state.sound) ytCmd('unMute'); var n = 0; var tm = setInterval(function () { n++; if (window.__ytPlaying || n > 10) { clearInterval(tm); return; } ytCmd('playVideo'); }, 1500); },
       toggleSound: function () { var on = !self.state.sound; ytCmd(on ? 'unMute' : 'mute'); if (on) { ytCmd('setVolume', [100]); ytCmd('playVideo'); } var bg = document.getElementById('reelbg'); if (bg && !window.__ytPlaying) { bg.muted = !on; var p = bg.play(); if (p && p.catch) p.catch(function () {}); } set({ sound: on }); },
+      togglePlayback: function () { var paused = !self.state.reelPaused, bg = document.getElementById('reelbg'); ytCmd(paused ? 'pauseVideo' : 'playVideo'); if (bg && !window.__ytPlaying) { if (paused) bg.pause(); else { var p = bg.play(); if (p && p.catch) p.catch(function () {}); } } set({ reelPaused: paused }); },
       playWithSound: function () { ytCmd('seekTo', [0, true]); ytCmd('unMute'); ytCmd('setVolume', [100]); ytCmd('setPlaybackQuality', ['hd1080']); ytCmd('playVideo'); var bg = document.getElementById('reelbg'); if (bg && !window.__ytPlaying) { bg.currentTime = 0; bg.muted = false; var p = bg.play(); if (p && p.catch) p.catch(function () {}); } var v = document.getElementById('reel'); if (v && v.scrollIntoView) v.scrollIntoView({ behavior: 'smooth', block: 'center' }); set({ sound: true }); }
     };
   }
