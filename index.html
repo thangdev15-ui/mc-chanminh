@@ -399,6 +399,7 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
   #ve-chan-minh>.wrap.g12.sec{display:flex!important;flex-direction:column!important;gap:24px!important}
   #ve-chan-minh>.wrap.g12.sec>.stk{order:2!important}
   #ve-chan-minh>.wrap.g12.sec>div:nth-child(2){order:1!important;padding-top:0!important}
+  #ve-chan-minh .about-portrait img{height:420px!important;object-position:center top!important}
   #ve-chan-minh>.wrap:not(.g12)>.g2>div:has(img){order:2!important}
   #ve-chan-minh>.wrap:not(.g12)>.g2>div:not(:has(img)){order:1!important}
   #ve-chan-minh>.wrap:not(.g12)>.g3>div:has(img){display:flex!important;flex-direction:column!important}
@@ -704,16 +705,14 @@ img[src*="d49f929b000e9d4fcf9d419954969f3c"],img[src*="5bd5b5e10311864eaa48e19bc
 <!-- ===== 02 VỀ CHẤN MINH (ivory) ===== -->
 <section id="ve-chan-minh" style="background: #FFFFFF; color: #0A0A0A;">
 <div class="wrap g12 sec" style="max-width: 1320px; margin: 0 auto; padding: 110px 40px; box-sizing: border-box; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 40px; align-items: start;">
-<div class="stk" style="grid-column: span 5; position: sticky; top: 128px; display: flex; flex-direction: column; gap: 12px;">
-<img class="tallimg" src="./assets/9db65a2e89d162910adcd1c789400a7f.jpg" alt="Chân dung MC Chấn Minh" style="width: 100%; height: 640px; object-fit: cover; object-position: center top; border-radius: 0; display: block;">
-</div>
-<div style="grid-column: span 7; display: flex; flex-direction: column; gap: 26px; padding-top: 10px;">
+<div style="grid-column: 6 / span 7; display: flex; flex-direction: column; gap: 26px; padding-top: 10px;">
 <span style="font-size: 12px; letter-spacing: 3px; font-weight: 800; color: #9A7B2F;">GIỚI THIỆU</span>
 <h2 class="h2" style="margin: 0; font-family: 'MHead', 'Montserrat', sans-serif; font-weight: 500; font-size: 40px; line-height: 1.1;">Người kể chuyện <span style="font-style: italic; color: #0A0A0A;">của những khoảnh khắc.</span></h2>
 <p style="margin: 0; font-family: 'MQuote', 'Montserrat', sans-serif; font-size: 17px; line-height: 1.5; color: #0A0A0A;">Với Chấn Minh, mỗi sự kiện đều có câu chuyện riêng. Đó có thể là niềm vui trong tiếng vỗ tay, sự xúc động trong phút tri ân hay một khoảnh khắc kết nối mà mọi người sẽ còn nhớ mãi.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.8; color: #5E5E5E;">11 năm kinh nghiệm, hơn 1.800 chương trình và hơn 200 thương hiệu đồng hành, Minh luôn chú trọng từ lời dẫn, cách kết nối đến sự chuẩn bị phía sau sân khấu. Dù là tiếng Việt, tiếng Anh hay song ngữ, mỗi chương trình đều cần một cách thể hiện phù hợp.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.8; color: #5E5E5E;">Bởi Minh tin rằng, một chương trình chỉn chu không chỉ nằm ở những gì diễn ra trên sân khấu, mà còn ở cảm xúc đọng lại sau khi ánh đèn khép lại.</p>
 <span style="font-family: 'MHead', 'Montserrat', sans-serif; font-size: 24px; color: #0A0A0A;">— Chấn Minh</span>
+<div class="about-portrait" style="overflow: hidden;"><img src="./assets/9db65a2e89d162910adcd1c789400a7f.jpg" alt="Chân dung MC Chấn Minh" style="width: 100%; height: 520px; object-fit: cover; object-position: center top; display: block;"></div>
 <div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #E1E1E1; padding-top: 22px;">
 <span style="font-size: 13px; letter-spacing: 2px; font-weight: 800; color: #5E5E5E;">HIỂU NGÀNH CỦA KHÁCH HÀNG</span>
 <div style="display: flex; flex-wrap: wrap; gap: 8px;"><sc-for list="{{industries}}" as="i" hint-placeholder-count="6"><span style="font-size: 14px; font-weight: 600; padding: 9px 14px; border-radius: 0; background: #FFFFFF; border: 1px solid #E1E1E1;">{{i}}</span></sc-for></div>
