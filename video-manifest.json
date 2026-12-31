@@ -259,5 +259,65 @@
     "drive_url": "https://drive.google.com/uc?id=1NzUve22z7MlFBnx4yBemiCtvQ1ycai2S",
     "match_score": 0.871,
     "status": "matched"
+  },
+  {
+    "video_id": "panasonic-20-nam",
+    "website_title": "PANASONIC | (Bilingual) Hội nghị 20 năm khách hàng",
+    "drive_name": "PANASONIC | (Bilingual) Hội nghị 20 năm khách hàng",
+    "drive_path": "BEST MOMENTS/PANASONIC | (Bilingual) Hội nghị 20 năm khách hàng",
+    "drive_url": "https://drive.google.com/file/d/1c512ol9mM2AZtgLxlUZql3N303uRQA2z/view",
+    "match_score": 1.0,
+    "status": "uploaded_verified",
+    "r2_url": "https://pub-1c5e302832674a4a82c4e66db93a3e12.r2.dev/videos/panasonic-20-nam.mp4",
+    "bytes": 921019027,
+    "thumbnail": "./assets/panasonic-20-nam.jpg"
+  },
+  {
+    "video_id": "cff-2-lan",
+    "website_title": "CFF | (Bilingual) 2 Lần Đồng Hành - Company Trip -> YEP",
+    "drive_name": "CFF | (Bilingual) 2 Lần Đồng Hành - Company Trip -> YEP",
+    "drive_path": "ĐỒNG HÀNH NHIỀU LẦN/CFF | (Bilingual) 2 Lần Đồng Hành - Company Trip -> YEP",
+    "drive_url": "https://drive.google.com/file/d/1LbkbU9XjKqnDd4mRCXRodDXleUh4_qx3/view",
+    "match_score": 1.0,
+    "status": "uploaded_verified",
+    "r2_url": "https://pub-1c5e302832674a4a82c4e66db93a3e12.r2.dev/videos/cff-2-lan.mp4",
+    "bytes": 2450306179,
+    "thumbnail": "./assets/cff-2-lan.jpg"
+  },
+  {
+    "video_id": "talentnet-2-lan",
+    "website_title": "TALENTNET | 2 Lần Đồng Hành - Company Trip 2025 & 2026",
+    "drive_name": "TALENTNET | 2 Lần Đồng Hành - Company Trip 2025 & 2026",
+    "drive_path": "ĐỒNG HÀNH NHIỀU LẦN/TALENTNET | 2 Lần Đồng Hành - Company Trip 2025 & 2026",
+    "drive_url": "https://drive.google.com/file/d/1DJKIRgx2PmhsNKqAOmrTHp4gDEHyNOZ5/view",
+    "match_score": 1.0,
+    "status": "uploaded_verified",
+    "r2_url": "https://pub-1c5e302832674a4a82c4e66db93a3e12.r2.dev/videos/talentnet-2-lan.mp4",
+    "bytes": 957475411,
+    "thumbnail": "./assets/talentnet-2-lan.jpg"
+  },
+  {
+    "video_id": "map-pacific-2-lan",
+    "website_title": "MAP PACIFIC | 2 Lần Đồng Hành - Hội Nghị Khách Hàng",
+    "drive_name": "MAP PACIFIC | 2 Lần Đồng Hành - Hội Nghị Khách Hàng",
+    "drive_path": "ĐỒNG HÀNH NHIỀU LẦN/MAP PACIFIC | 2 Lần Đồng Hành - Hội Nghị Khách Hàng",
+    "drive_url": "https://drive.google.com/file/d/1InjKRaB7HiSEiBR4eW84pnvZlf660JvQ/view",
+    "match_score": 1.0,
+    "status": "uploaded_verified",
+    "r2_url": "https://pub-1c5e302832674a4a82c4e66db93a3e12.r2.dev/videos/map-pacific-2-lan.mp4",
+    "bytes": 574852644,
+    "thumbnail": "./assets/map-pacific-2-lan.jpg"
+  },
+  {
+    "video_id": "bvers-together-in-motion",
+    "website_title": "BVers | (Bilingual) Company Trip 2026 - Together In Motion",
+    "drive_name": "BVers | (Bilingual) Company Trip 2026 - Together In Motion",
+    "drive_path": "HÀNH TRÌNH LÀM NGHỀ/BVers | (Bilingual) Company Trip 2026 - Together In Motion",
+    "drive_url": "https://drive.google.com/file/d/1Nlo01bxpDJBRy1zEy-rGhxxB7ShSIYtK/view",
+    "match_score": 1.0,
+    "status": "uploaded_verified",
+    "r2_url": "https://pub-1c5e302832674a4a82c4e66db93a3e12.r2.dev/videos/bvers-together-in-motion.mp4",
+    "bytes": 751236105,
+    "thumbnail": "./assets/bvers-together-in-motion.jpg"
   }
 ]
